@@ -8,7 +8,7 @@ import type { TemplatesIndex } from '../lib/types';
 const indexPath = path.resolve(process.cwd(), 'public/data/templates.json');
 const templatesIndex = JSON.parse(fs.readFileSync(indexPath, 'utf-8')) as TemplatesIndex;
 
-const siteBase = Astro.site ?? new URL('http://localhost:4321');
+const siteBase = Astro.site ?? new URL('https://ignorekit.omega-playground.workers.dev');
 const pageUrl = new URL('/', siteBase).toString();
 const ogImageUrl = new URL('/ogp.png', siteBase).toString();
 

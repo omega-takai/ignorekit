@@ -11,7 +11,7 @@ export interface Props {
 
 const { title, description, ogType = 'website', noindex = false, jsonLd } = Astro.props;
 
-const siteBase = Astro.site ?? new URL('http://localhost:4321');
+const siteBase = Astro.site ?? new URL('https://ignorekit.omega-playground.workers.dev');
 const canonicalUrl = new URL(Astro.url.pathname, siteBase).toString();
 const ogImageUrl = new URL('/ogp.png', siteBase).toString();
 const currentPath = Astro.url.pathname;
