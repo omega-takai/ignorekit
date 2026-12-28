@@ -13,7 +13,8 @@
       "!**/.astro",
       "!**/.wrangler",
       "!**/node_modules",
-      "!**/public/data"
+      "!**/public/data",
+      "!renovate.json"
     ]
   },
   "formatter": {
