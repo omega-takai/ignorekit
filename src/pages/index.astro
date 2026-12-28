@@ -1,0 +1,41 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import GeneratorApp from '../components/GeneratorApp.svelte';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import type { TemplatesIndex } from '../lib/types';
+
+const indexPath = path.resolve(process.cwd(), 'public/data/templates.json');
+const templatesIndex = JSON.parse(fs.readFileSync(indexPath, 'utf-8')) as TemplatesIndex;
+
+const siteBase = Astro.site ?? new URL('http://localhost:4321');
+const pageUrl = new URL('/', siteBase).toString();
+const ogImageUrl = new URL('/ogp.png', siteBase).toString();
+
+const title = 'IgnoreKit — 静的 .gitignore ビルダー & 結合プレビュー';
+const description =
+  'github/gitignore 公式テンプレートを検索・複数選択し、結合 .gitignore のオンデマンドプレビュー・コピー・ダウンロード・URL共有ができる静的Webツール。';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'IgnoreKit',
+  url: pageUrl,
+  description,
+  applicationCategory: 'DeveloperApplication',
+  operatingSystem: 'All',
+  browserRequirements: 'Requires JavaScript',
+  image: ogImageUrl,
+  inLanguage: 'ja',
+  isAccessibleForFree: true,
+  offers: {
+    '@type': 'Offer',
+    price: 0,
+    priceCurrency: 'JPY',
+  },
+};
+---
+
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
+  <GeneratorApp client:load index={templatesIndex} />
+</BaseLayout>

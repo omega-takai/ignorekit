@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup mise (Node 26 + pnpm)
+        uses: jdx/mise-action@v2
+        with:
+          install: true
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Astro typecheck
+        run: pnpm exec astro check
+
+      - name: Lint
+        run: pnpm run lint
+
+      - name: Unit & integration tests
+        run: pnpm test
+
+      - name: Static SSG build
+        run: pnpm run build
+
+      - name: Wrangler dry-run
+        run: npx wrangler deploy --dry-run

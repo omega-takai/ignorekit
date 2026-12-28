@@ -1,0 +1,122 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const siteBase = Astro.site ?? new URL('http://localhost:4321');
+const homeUrl = new URL('/', siteBase).toString();
+const aboutUrl = new URL('/about/', siteBase).toString();
+
+const title = 'About — IgnoreKit | 設計方針・テンプレート同期・ライセンス';
+const description =
+  'IgnoreKit は github/gitignore 公式テンプレートを Web 上で検索・選択し、結合プレビューやダウンロード・URL共有ができる静的Webアプリです。仕組み・プライバシー設計・ライセンスを紹介します。';
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'AboutPage',
+    name: title,
+    url: aboutUrl,
+    description,
+    inLanguage: 'ja',
+    isPartOf: {
+      '@type': 'WebSite',
+      name: 'IgnoreKit',
+      url: homeUrl,
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Builder',
+        item: homeUrl,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'About',
+        item: aboutUrl,
+      },
+    ],
+  },
+];
+---
+
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
+  <article class="about">
+    <h1>IgnoreKit について</h1>
+    <p class="lead">
+      <strong>IgnoreKit</strong> は、公式
+      <a href="https://github.com/github/gitignore" rel="noopener noreferrer" target="_blank">github/gitignore</a>
+      リポジトリのテンプレートを Web 上で視覚的に検索・選択し、その場で結合プレビュー・コピー・ダウンロード・URL 共有できる完全静的 Web アプリケーションです。
+    </p>
+
+    <section class="card">
+      <h2>主な特徴</h2>
+      <ul>
+        <li>
+          <strong>直感的な検索・複数選択</strong>: テンプレートをキーワードや用途別カテゴリー（Web 開発・ネイティブアプリ・バックエンド・OS・エディタ・クラウド・ゲーム・データ等）で素早く絞り込み、GUI のチップ選択やキーボード操作（<code>/</code>・矢印・<code>Enter</code>）で軽快に選択できます。
+        </li>
+        <li>
+          <strong>オンデマンド結合プレビュー・ダウンロード</strong>: 初期ロード時は軽量なインデックス（<code>templates.json</code>）のみを使用し、選択したテンプレート本文だけを同一オリジンの静的ファイルから取得・メモリキャッシュして結合表示。任意で重複ルール行を除去し、そのままコピーまたは <code>.gitignore</code> としてダウンロードできます。
+        </li>
+        <li>
+          <strong>URL クエリ双方向同期</strong>: 選択状態やオプションは <code>?t=...&amp;dedupe=1</code> に自動反映され、チームメンバーへそのまま共有できます。
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>テンプレート分類と同期の仕組み</h2>
+      <p>
+        テンプレートは GitHub Actions の定期ワークフローにより
+        <a href="https://github.com/github/gitignore" rel="noopener noreferrer" target="_blank">github/gitignore</a>
+        の Git Trees API から差分取得し、以下の 3 カテゴリに分類して静的アセットとして配信しています。
+      </p>
+      <ul>
+        <li><code>language</code>: リポジトリ直下の言語・フレームワーク別テンプレート</li>
+        <li><code>global</code>: <code>Global/</code> 配下の OS・エディタ・ツール別テンプレート</li>
+        <li><code>community</code>: <code>community/</code> 配下のコミュニティ保守テンプレート</li>
+      </ul>
+      <p>
+        シンボリックリンク（例: <code>Clojure.gitignore</code> → <code>Leiningen.gitignore</code>）はビルド時にリンク先本文へ解決し、同名テンプレート衝突はパスベースの一意 ID で安全に区別します。
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>プライバシーとゼロランタイム API 設計</h2>
+      <p>
+        本アプリは Astro による静的サイト生成（SSG）と Cloudflare Workers Static Assets で配信されており、ブラウザからの外部 API 通信・トラッキング・サーバー側データ保存を一切行いません。
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>ライセンスと帰属</h2>
+      <ul>
+        <li>
+          テンプレートデータ:
+          <a href="https://github.com/github/gitignore/blob/main/LICENSE" rel="noopener noreferrer" target="_blank">github/gitignore</a>
+          （CC0-1.0 Universal）
+        </li>
+      </ul>
+    </section>
+
+    <p class="back-link">
+      <a href="/">← Builder に戻る</a>
+    </p>
+  </article>
+</BaseLayout>
+
+<style>
+  .about { display: grid; gap: 1.25rem; }
+  .about h1 { margin: 0; font-size: clamp(1.5rem, 2.5vw, 2rem); }
+  .lead { margin: 0; color: var(--muted); font-size: 1rem; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; }
+  .card h2 { margin: 0 0 0.65rem; font-size: 1.1rem; }
+  .card p { margin: 0 0 0.6rem; color: var(--text); }
+  .card p:last-child { margin-bottom: 0; }
+  .card ul { margin: 0; padding-left: 1.25rem; display: grid; gap: 0.45rem; }
+  .back-link { margin: 0.5rem 0 0; }
+</style>

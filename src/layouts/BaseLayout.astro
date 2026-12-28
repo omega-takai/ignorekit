@@ -1,0 +1,121 @@
+---
+import pkg from '../../package.json';
+
+export interface Props {
+  title: string;
+  description: string;
+  ogType?: 'website' | 'article';
+  noindex?: boolean;
+  jsonLd?: Record<string, unknown> | readonly Record<string, unknown>[];
+}
+
+const { title, description, ogType = 'website', noindex = false, jsonLd } = Astro.props;
+
+const siteBase = Astro.site ?? new URL('http://localhost:4321');
+const canonicalUrl = new URL(Astro.url.pathname, siteBase).toString();
+const ogImageUrl = new URL('/ogp.png', siteBase).toString();
+const currentPath = Astro.url.pathname;
+const appVersion = pkg.version;
+const repoUrl = 'https://github.com/omega-takai/ignorekit';
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="IgnoreKit" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="IgnoreKit: Static .gitignore Builder & Preview" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    {jsonLd && (
+      <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    )}
+
+    <style is:global>
+      :root {
+        --bg: #0b1120;
+        --surface: #0f172a;
+        --surface-soft: #111c33;
+        --border: #1e293b;
+        --hover: #172554;
+        --chip-bg: #0c4a6e38;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #38bdf8;
+        --sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+        --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      * { box-sizing: border-box; }
+      html { overflow-x: clip; scrollbar-width: none; }
+      html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; }
+      body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.6; overflow-x: clip; scrollbar-width: none; }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      code { font-family: var(--mono); }
+      .shell { max-width: 880px; margin: 0 auto; padding: 1rem 1.25rem; min-height: 100vh; display: flex; flex-direction: column; }
+      header.topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.25rem 0 0.9rem; margin-bottom: 0.5rem; }
+      .brand { font-weight: 700; font-size: 1rem; letter-spacing: 0.01em; color: var(--muted); }
+      .brand:hover { color: var(--text); text-decoration: none; }
+      nav { display: inline-flex; gap: 1.1rem; font-size: 0.88rem; }
+      nav a { color: var(--muted); }
+      nav a:hover { color: var(--text); text-decoration: none; }
+      nav a[aria-current='page'] { font-weight: 600; color: var(--text); }
+      main { flex: 1; display: flex; flex-direction: column; }
+      footer.foot { margin-top: 2.5rem; padding: 1rem 0 0.25rem; border-top: 1px solid #1e293b80; color: var(--muted); font-size: 0.8rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem 1.25rem; }
+      footer.foot .foot-group { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.6rem; }
+    </style>
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <a class="brand" href="/">IgnoreKit</a>
+        <nav aria-label="メインナビゲーション">
+          <a href="/" aria-current={currentPath === '/' ? 'page' : undefined}>Builder</a>
+          <a href="/about/" aria-current={currentPath.startsWith('/about') ? 'page' : undefined}>About</a>
+        </nav>
+      </header>
+      <main>
+        <slot />
+      </main>
+      <footer class="foot">
+        <span class="foot-group">
+          <span>© OMEGA Takai</span>
+          <span aria-hidden="true">·</span>
+          <span>v{appVersion}</span>
+          <span aria-hidden="true">·</span>
+          <a href={repoUrl} rel="noopener noreferrer" target="_blank">GitHub</a>
+        </span>
+        <span class="foot-group">
+          <span>
+            Templates from{' '}
+            <a href="https://github.com/github/gitignore" rel="noopener noreferrer" target="_blank">github/gitignore</a>{' '}
+            (CC0-1.0)
+          </span>
+          <span aria-hidden="true">·</span>
+          <span>Zero runtime API</span>
+        </span>
+      </footer>
+    </div>
+  </body>
+</html>

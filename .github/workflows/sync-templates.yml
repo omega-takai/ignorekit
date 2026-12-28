@@ -1,0 +1,41 @@
+name: Sync github/gitignore Templates
+
+on:
+  schedule:
+    - cron: "0 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup mise (Node 26 + pnpm)
+        uses: jdx/mise-action@v2
+        with:
+          install: true
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Sync templates from github/gitignore
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: pnpm run sync:templates
+
+      - name: Verify build and tests
+        run: pnpm test && pnpm run build
+
+      - name: Create Pull Request if changed
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "chore(templates): sync github/gitignore templates"
+          branch: chore/sync-gitignore-templates
+          title: "chore(templates): sync github/gitignore templates"
+          body: "Automated weekly sync from `github/gitignore` via Git Trees API."

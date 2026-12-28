@@ -1,0 +1,32 @@
+{
+  "name": "ignorekit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static .gitignore builder with visual template selection, on-demand merged preview, and URL sharing.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "sync:templates": "node scripts/sync-templates.ts",
+    "verify": "pnpm exec astro check && pnpm run lint && pnpm test && pnpm run build && WRANGLER_HIDE_BANNER=true pnpm exec wrangler deploy --dry-run"
+  },
+  "dependencies": {
+    "@astrojs/svelte": "9.1.7",
+    "astro": "7.5.3",
+    "svelte": "5.63.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@biomejs/biome": "2.6.12",
+    "@types/node": "26.6.12",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2",
+    "wrangler": "4.177.0"
+  }
+}

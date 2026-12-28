@@ -1,0 +1,2865 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-12-28T07:52:44.304Z",
+  "sourceRepo": "github/gitignore",
+  "treeSha": "2dd7806f98e9d52e8568c52afe126c0721f38dcf",
+  "count": 317,
+  "templates": [
+    {
+      "id": "language/actionscript",
+      "name": "Actionscript",
+      "category": "language",
+      "path": "Actionscript.gitignore",
+      "contentUrl": "/data/templates/language/actionscript.txt",
+      "sizeBytes": 350,
+      "blobSha": "5d947ca8879f8a9072fe485c566204e3c2929e80"
+    },
+    {
+      "id": "language/ada",
+      "name": "Ada",
+      "category": "language",
+      "path": "Ada.gitignore",
+      "contentUrl": "/data/templates/language/ada.txt",
+      "sizeBytes": 51,
+      "blobSha": "b4d703968a488445345202ef8d45a35cc802aa03"
+    },
+    {
+      "id": "language/adventuregamestudio",
+      "name": "AdventureGameStudio",
+      "category": "language",
+      "path": "AdventureGameStudio.gitignore",
+      "contentUrl": "/data/templates/language/adventuregamestudio.txt",
+      "sizeBytes": 495,
+      "blobSha": "27a089f475c5f0462da14e2ee5a8d7e37be22d2c"
+    },
+    {
+      "id": "language/agda",
+      "name": "Agda",
+      "category": "language",
+      "path": "Agda.gitignore",
+      "contentUrl": "/data/templates/language/agda.txt",
+      "sizeBytes": 22,
+      "blobSha": "3f1eedec04b7f914ec2df6ed5cb31d2bac10a11a"
+    },
+    {
+      "id": "global/agents",
+      "name": "Agents",
+      "category": "global",
+      "path": "Global/Agents.gitignore",
+      "contentUrl": "/data/templates/global/agents.txt",
+      "sizeBytes": 1233,
+      "blobSha": "fe04c86df256b2f49f11c0e44aa77a1a19009786"
+    },
+    {
+      "id": "global/al",
+      "name": "AL",
+      "category": "global",
+      "path": "Global/AL.gitignore",
+      "contentUrl": "/data/templates/global/al.txt",
+      "sizeBytes": 185,
+      "blobSha": "3cdf36b7cb338655866c83db60656bef3f25b128"
+    },
+    {
+      "id": "community/alteryx",
+      "name": "Alteryx",
+      "category": "community",
+      "path": "community/Alteryx.gitignore",
+      "contentUrl": "/data/templates/community/alteryx.txt",
+      "sizeBytes": 980,
+      "blobSha": "12d8be96adee20709cc0a6eff3c7d7a8299e5850"
+    },
+    {
+      "id": "community/altiumdesigner",
+      "name": "AltiumDesigner",
+      "category": "community",
+      "path": "community/AltiumDesigner.gitignore",
+      "contentUrl": "/data/templates/community/altiumdesigner.txt",
+      "sizeBytes": 388,
+      "blobSha": "5e410492cb66e5208937dbf772dc004c6168ca0e"
+    },
+    {
+      "id": "language/android",
+      "name": "Android",
+      "category": "language",
+      "path": "Android.gitignore",
+      "contentUrl": "/data/templates/language/android.txt",
+      "sizeBytes": 455,
+      "blobSha": "b7fb64cfad612653cd27a221ba3b059c52084635"
+    },
+    {
+      "id": "language/angular",
+      "name": "Angular",
+      "category": "language",
+      "path": "Angular.gitignore",
+      "contentUrl": "/data/templates/language/angular.txt",
+      "sizeBytes": 320,
+      "blobSha": "85645f90c4fe0d38fae273ace7dd536a17831c90"
+    },
+    {
+      "id": "global/anjuta",
+      "name": "Anjuta",
+      "category": "global",
+      "path": "Global/Anjuta.gitignore",
+      "contentUrl": "/data/templates/global/anjuta.txt",
+      "sizeBytes": 78,
+      "blobSha": "20dd42c53e6f0df8233fee457b664d443ee729f4"
+    },
+    {
+      "id": "global/ansible",
+      "name": "Ansible",
+      "category": "global",
+      "path": "Global/Ansible.gitignore",
+      "contentUrl": "/data/templates/global/ansible.txt",
+      "sizeBytes": 143,
+      "blobSha": "7ca0eec52c07a41c96d04b571d9fedf9b4ada96f"
+    },
+    {
+      "id": "language/appceleratortitanium",
+      "name": "AppceleratorTitanium",
+      "category": "language",
+      "path": "AppceleratorTitanium.gitignore",
+      "contentUrl": "/data/templates/language/appceleratortitanium.txt",
+      "sizeBytes": 45,
+      "blobSha": "3abea5597613e5baef43877d021dbcdf68048d17"
+    },
+    {
+      "id": "language/appengine",
+      "name": "AppEngine",
+      "category": "language",
+      "path": "AppEngine.gitignore",
+      "contentUrl": "/data/templates/language/appengine.txt",
+      "sizeBytes": 58,
+      "blobSha": "62273454531a136f13f5ce156157c03e243e8c2c"
+    },
+    {
+      "id": "global/archives",
+      "name": "Archives",
+      "category": "global",
+      "path": "Global/Archives.gitignore",
+      "contentUrl": "/data/templates/global/archives.txt",
+      "sizeBytes": 343,
+      "blobSha": "8c92521b4c2b56599797a3114f496ace06ef6192"
+    },
+    {
+      "id": "language/archlinuxpackages",
+      "name": "ArchLinuxPackages",
+      "category": "language",
+      "path": "ArchLinuxPackages.gitignore",
+      "contentUrl": "/data/templates/language/archlinuxpackages.txt",
+      "sizeBytes": 81,
+      "blobSha": "289fa5c6775e80edeba50b44791816614f8b18b2"
+    },
+    {
+      "id": "community/embedded/atmelstudio",
+      "name": "AtmelStudio (embedded)",
+      "category": "community",
+      "path": "community/embedded/AtmelStudio.gitignore",
+      "contentUrl": "/data/templates/community/embedded/atmelstudio.txt",
+      "sizeBytes": 408,
+      "blobSha": "5dfc4696538447de780f5abea463766cce04a36a"
+    },
+    {
+      "id": "community/autoit",
+      "name": "AutoIt",
+      "category": "community",
+      "path": "community/AutoIt.gitignore",
+      "contentUrl": "/data/templates/community/autoit.txt",
+      "sizeBytes": 116,
+      "blobSha": "1310b9319f5e6cbc8627af939ef3136a64a50f9b"
+    },
+    {
+      "id": "community/automationstudio",
+      "name": "AutomationStudio",
+      "category": "community",
+      "path": "community/AutomationStudio.gitignore",
+      "contentUrl": "/data/templates/community/automationstudio.txt",
+      "sizeBytes": 458,
+      "blobSha": "b5552b17a08548440066c50b31c1ed717a10c856"
+    },
+    {
+      "id": "language/autotools",
+      "name": "Autotools",
+      "category": "language",
+      "path": "Autotools.gitignore",
+      "contentUrl": "/data/templates/language/autotools.txt",
+      "sizeBytes": 774,
+      "blobSha": "9a478264308f040b0e2ce8741b84b2cd4e1b64ad"
+    },
+    {
+      "id": "community/b4x",
+      "name": "B4X",
+      "category": "community",
+      "path": "community/B4X.gitignore",
+      "contentUrl": "/data/templates/community/b4x.txt",
+      "sizeBytes": 33,
+      "blobSha": "197c7bb2d454c06734761fee19dd19e3b945d3b9"
+    },
+    {
+      "id": "global/backup",
+      "name": "Backup",
+      "category": "global",
+      "path": "Global/Backup.gitignore",
+      "contentUrl": "/data/templates/global/backup.txt",
+      "sizeBytes": 182,
+      "blobSha": "99a00d3ae6a95887c2e3a605b24d8c1f3021e4a3"
+    },
+    {
+      "id": "language/ballerina",
+      "name": "Ballerina",
+      "category": "language",
+      "path": "Ballerina.gitignore",
+      "contentUrl": "/data/templates/language/ballerina.txt",
+      "sizeBytes": 232,
+      "blobSha": "030a350fbf9dcd0019fe30d0f7270d70d8b8b921"
+    },
+    {
+      "id": "global/bazaar",
+      "name": "Bazaar",
+      "category": "global",
+      "path": "Global/Bazaar.gitignore",
+      "contentUrl": "/data/templates/global/bazaar.txt",
+      "sizeBytes": 17,
+      "blobSha": "3cbbcbd11ec7c478b54f830c22c75c40915f9f96"
+    },
+    {
+      "id": "community/bazel",
+      "name": "Bazel",
+      "category": "community",
+      "path": "community/Bazel.gitignore",
+      "contentUrl": "/data/templates/community/bazel.txt",
+      "sizeBytes": 459,
+      "blobSha": "4e1d5a2ba0a423b90db8abae3c10af8da5edd2f8"
+    },
+    {
+      "id": "community/beef",
+      "name": "Beef",
+      "category": "community",
+      "path": "community/Beef.gitignore",
+      "contentUrl": "/data/templates/community/beef.txt",
+      "sizeBytes": 37,
+      "blobSha": "5c26f6a2cbe9b198cf272bc1453e4c113605394f"
+    },
+    {
+      "id": "community/php/bitrix",
+      "name": "Bitrix (PHP)",
+      "category": "community",
+      "path": "community/PHP/Bitrix.gitignore",
+      "contentUrl": "/data/templates/community/php/bitrix.txt",
+      "sizeBytes": 556,
+      "blobSha": "d288916f36d4441d42a91b2ff86570478a8b4ec1"
+    },
+    {
+      "id": "global/bricxcc",
+      "name": "BricxCC",
+      "category": "global",
+      "path": "Global/BricxCC.gitignore",
+      "contentUrl": "/data/templates/global/bricxcc.txt",
+      "sizeBytes": 72,
+      "blobSha": "c1d16a46c98ac2f2f2a7433f167ba407d2093a4a"
+    },
+    {
+      "id": "language/bun",
+      "name": "bun",
+      "category": "language",
+      "path": "bun.gitignore",
+      "contentUrl": "/data/templates/language/bun.txt",
+      "sizeBytes": 1701,
+      "blobSha": "9703c86bd81b869314016d768ddf7a3995b6ceae"
+    },
+    {
+      "id": "language/c",
+      "name": "C",
+      "category": "language",
+      "path": "C.gitignore",
+      "contentUrl": "/data/templates/language/c.txt",
+      "sizeBytes": 453,
+      "blobSha": "29c6485821df19a06dff568528461c8e4caff05e"
+    },
+    {
+      "id": "language/c++",
+      "name": "C++",
+      "category": "language",
+      "path": "C++.gitignore",
+      "contentUrl": "/data/templates/language/c++.txt",
+      "sizeBytes": 647,
+      "blobSha": "03fbc4822f43eca3c0f93afe4aacf942a8d11810"
+    },
+    {
+      "id": "language/cakephp",
+      "name": "CakePHP",
+      "category": "language",
+      "path": "CakePHP.gitignore",
+      "contentUrl": "/data/templates/language/cakephp.txt",
+      "sizeBytes": 353,
+      "blobSha": "c6597e4eabf8c5e9e6a6388ca786c7f507ddec00"
+    },
+    {
+      "id": "global/calabash",
+      "name": "Calabash",
+      "category": "global",
+      "path": "Global/Calabash.gitignore",
+      "contentUrl": "/data/templates/global/calabash.txt",
+      "sizeBytes": 107,
+      "blobSha": "8a75b329dcdb6ecfff00b8ac80ee9f405c6c1a38"
+    },
+    {
+      "id": "community/aws/cdk",
+      "name": "CDK (AWS)",
+      "category": "community",
+      "path": "community/AWS/CDK.gitignore",
+      "contentUrl": "/data/templates/community/aws/cdk.txt",
+      "sizeBytes": 130,
+      "blobSha": "3fc2f79918b27cd644bd249400eaecca2d55a932"
+    },
+    {
+      "id": "language/cfwheels",
+      "name": "CFWheels",
+      "category": "language",
+      "path": "CFWheels.gitignore",
+      "contentUrl": "/data/templates/language/cfwheels.txt",
+      "sizeBytes": 205,
+      "blobSha": "f2fec34ff897c8af9a339bb7ade95841229e3109"
+    },
+    {
+      "id": "language/chefcookbook",
+      "name": "ChefCookbook",
+      "category": "language",
+      "path": "ChefCookbook.gitignore",
+      "contentUrl": "/data/templates/language/chefcookbook.txt",
+      "sizeBytes": 77,
+      "blobSha": "5ee7b7a9a1806b35853f7e836a0a7fde15aaf509"
+    },
+    {
+      "id": "language/clojure",
+      "name": "Clojure",
+      "category": "language",
+      "path": "Clojure.gitignore",
+      "contentUrl": "/data/templates/language/clojure.txt",
+      "aliasOf": "Leiningen.gitignore",
+      "sizeBytes": 157,
+      "blobSha": "7657a270c457f4d600c76f2a91775c90b730062d"
+    },
+    {
+      "id": "global/cloud9",
+      "name": "Cloud9",
+      "category": "global",
+      "path": "Global/Cloud9.gitignore",
+      "contentUrl": "/data/templates/global/cloud9.txt",
+      "sizeBytes": 45,
+      "blobSha": "3f4384df508b4d9dc2aa8b8f3b3f56a529b75e5c"
+    },
+    {
+      "id": "language/cmake",
+      "name": "CMake",
+      "category": "language",
+      "path": "CMake.gitignore",
+      "contentUrl": "/data/templates/language/cmake.txt",
+      "sizeBytes": 588,
+      "blobSha": "7eedfdf5b3666291ce21b99cb681d3cf9faa6060"
+    },
+    {
+      "id": "language/codeigniter",
+      "name": "CodeIgniter",
+      "category": "language",
+      "path": "CodeIgniter.gitignore",
+      "contentUrl": "/data/templates/language/codeigniter.txt",
+      "sizeBytes": 352,
+      "blobSha": "f447dc307bfb502cdc6f7ef62de0eca58796ca90"
+    },
+    {
+      "id": "global/codekit",
+      "name": "CodeKit",
+      "category": "global",
+      "path": "Global/CodeKit.gitignore",
+      "contentUrl": "/data/templates/global/codekit.txt",
+      "sizeBytes": 70,
+      "blobSha": "09b84126cea55cd47b71eab5e7e6cf262686ef3d"
+    },
+    {
+      "id": "community/php/codesniffer",
+      "name": "CodeSniffer (PHP)",
+      "category": "community",
+      "path": "community/PHP/CodeSniffer.gitignore",
+      "contentUrl": "/data/templates/community/php/codesniffer.txt",
+      "sizeBytes": 151,
+      "blobSha": "cf8b8a922bd3d026512f1bcbf99d91c54e41656f"
+    },
+    {
+      "id": "community/boxlang/coldbox",
+      "name": "ColdBox (BoxLang)",
+      "category": "community",
+      "path": "community/BoxLang/ColdBox.gitignore",
+      "contentUrl": "/data/templates/community/boxlang/coldbox.txt",
+      "sizeBytes": 338,
+      "blobSha": "5cc5ccde7b23b1e85a0bae6f12b856d2c89ef31f"
+    },
+    {
+      "id": "community/cfml/coldbox",
+      "name": "ColdBox (CFML)",
+      "category": "community",
+      "path": "community/CFML/ColdBox.gitignore",
+      "contentUrl": "/data/templates/community/cfml/coldbox.txt",
+      "sizeBytes": 319,
+      "blobSha": "93f003fad30985e5592ae7544aa8834c32685a17"
+    },
+    {
+      "id": "language/commonlisp",
+      "name": "CommonLisp",
+      "category": "language",
+      "path": "CommonLisp.gitignore",
+      "contentUrl": "/data/templates/language/commonlisp.txt",
+      "sizeBytes": 158,
+      "blobSha": "e7de127b014060bb3414971121e2fa7a9d7edb54"
+    },
+    {
+      "id": "language/composer",
+      "name": "Composer",
+      "category": "language",
+      "path": "Composer.gitignore",
+      "contentUrl": "/data/templates/language/composer.txt",
+      "sizeBytes": 274,
+      "blobSha": "a67d42b32f8693498f7996ecce27df94a04728f6"
+    },
+    {
+      "id": "language/concrete5",
+      "name": "Concrete5",
+      "category": "language",
+      "path": "Concrete5.gitignore",
+      "contentUrl": "/data/templates/language/concrete5.txt",
+      "sizeBytes": 326,
+      "blobSha": "d6c11ad2b48d369182116b7e6ae322a6add2ce1f"
+    },
+    {
+      "id": "language/coq",
+      "name": "Coq",
+      "category": "language",
+      "path": "Coq.gitignore",
+      "contentUrl": "/data/templates/language/coq.txt",
+      "sizeBytes": 489,
+      "blobSha": "66596b22ed3ae5298158d3adb7e61755a861f74d"
+    },
+    {
+      "id": "community/javascript/cordova",
+      "name": "Cordova (JavaScript)",
+      "category": "community",
+      "path": "community/JavaScript/Cordova.gitignore",
+      "contentUrl": "/data/templates/community/javascript/cordova.txt",
+      "sizeBytes": 229,
+      "blobSha": "4bd87859e1275fec78cae889537bf8de94c2f56e"
+    },
+    {
+      "id": "community/dotnet/core",
+      "name": "core (DotNet)",
+      "category": "community",
+      "path": "community/DotNet/core.gitignore",
+      "contentUrl": "/data/templates/community/dotnet/core.txt",
+      "sizeBytes": 341,
+      "blobSha": "a437a65301378f13c402a78d61b6e56ff5727acb"
+    },
+    {
+      "id": "language/craftcms",
+      "name": "CraftCMS",
+      "category": "language",
+      "path": "CraftCMS.gitignore",
+      "contentUrl": "/data/templates/language/craftcms.txt",
+      "sizeBytes": 188,
+      "blobSha": "0d81b397e35e2b4f10695a30ac7923daa8421a72"
+    },
+    {
+      "id": "language/cuda",
+      "name": "CUDA",
+      "category": "language",
+      "path": "CUDA.gitignore",
+      "contentUrl": "/data/templates/language/cuda.txt",
+      "sizeBytes": 38,
+      "blobSha": "cb385db83feab198506af09a2de20526e2252979"
+    },
+    {
+      "id": "global/cursor",
+      "name": "Cursor",
+      "category": "global",
+      "path": "Global/Cursor.gitignore",
+      "contentUrl": "/data/templates/global/cursor.txt",
+      "sizeBytes": 36,
+      "blobSha": "234f905b0eaa593bd726375b8ced5e7f6f238eae"
+    },
+    {
+      "id": "global/cvs",
+      "name": "CVS",
+      "category": "global",
+      "path": "Global/CVS.gitignore",
+      "contentUrl": "/data/templates/global/cvs.txt",
+      "sizeBytes": 40,
+      "blobSha": "1695352e146af3830cb9cf37f79c813b539f497f"
+    },
+    {
+      "id": "language/d",
+      "name": "D",
+      "category": "language",
+      "path": "D.gitignore",
+      "contentUrl": "/data/templates/language/d.txt",
+      "sizeBytes": 207,
+      "blobSha": "74b926fc90129d656d623f6b3210503d97c22c6c"
+    },
+    {
+      "id": "language/dart",
+      "name": "Dart",
+      "category": "language",
+      "path": "Dart.gitignore",
+      "contentUrl": "/data/templates/language/dart.txt",
+      "sizeBytes": 665,
+      "blobSha": "acdebd22174caeabb1eeb5e55daae9d0e56d2b45"
+    },
+    {
+      "id": "global/darteditor",
+      "name": "DartEditor",
+      "category": "global",
+      "path": "Global/DartEditor.gitignore",
+      "contentUrl": "/data/templates/global/darteditor.txt",
+      "sizeBytes": 19,
+      "blobSha": "948920b420e783cc163dfedf9b8b38f0aed729ad"
+    },
+    {
+      "id": "language/delphi",
+      "name": "Delphi",
+      "category": "language",
+      "path": "Delphi.gitignore",
+      "contentUrl": "/data/templates/language/delphi.txt",
+      "sizeBytes": 1882,
+      "blobSha": "0e35f73f6b4613dc3b27667cbb4b130061731a6d"
+    },
+    {
+      "id": "language/deno",
+      "name": "Deno",
+      "category": "language",
+      "path": "Deno.gitignore",
+      "contentUrl": "/data/templates/language/deno.txt",
+      "sizeBytes": 243,
+      "blobSha": "2faaca021dfd13fb8bcf8b8804b794832552ddb3"
+    },
+    {
+      "id": "global/diff",
+      "name": "Diff",
+      "category": "global",
+      "path": "Global/Diff.gitignore",
+      "contentUrl": "/data/templates/global/diff.txt",
+      "sizeBytes": 15,
+      "blobSha": "59491b4440cf13e5ad04fc4de99b36c8a1f145a8"
+    },
+    {
+      "id": "language/dm",
+      "name": "DM",
+      "category": "language",
+      "path": "DM.gitignore",
+      "contentUrl": "/data/templates/language/dm.txt",
+      "sizeBytes": 29,
+      "blobSha": "ba5abdab83666220c8dbd5367c9cff1d4898222c"
+    },
+    {
+      "id": "language/dotnet",
+      "name": "Dotnet",
+      "category": "language",
+      "path": "Dotnet.gitignore",
+      "contentUrl": "/data/templates/language/dotnet.txt",
+      "sizeBytes": 974,
+      "blobSha": "7282dbf28f33253323523edee3e68f3587b87574"
+    },
+    {
+      "id": "community/dotter",
+      "name": "Dotter",
+      "category": "community",
+      "path": "community/Dotter.gitignore",
+      "contentUrl": "/data/templates/community/dotter.txt",
+      "sizeBytes": 115,
+      "blobSha": "86e82e8c5f7b10d12b8cff20ea2fc2efec508db6"
+    },
+    {
+      "id": "global/dreamweaver",
+      "name": "Dreamweaver",
+      "category": "global",
+      "path": "Global/Dreamweaver.gitignore",
+      "contentUrl": "/data/templates/global/dreamweaver.txt",
+      "sizeBytes": 101,
+      "blobSha": "0621a3d53b5c06bd9fe66e336ac5c833f11eae81"
+    },
+    {
+      "id": "global/dropbox",
+      "name": "Dropbox",
+      "category": "global",
+      "path": "Global/Dropbox.gitignore",
+      "contentUrl": "/data/templates/global/dropbox.txt",
+      "sizeBytes": 68,
+      "blobSha": "40f4a469d25229a8e8d3aefd90f43babc7f4ef58"
+    },
+    {
+      "id": "language/drupal",
+      "name": "Drupal",
+      "category": "language",
+      "path": "Drupal.gitignore",
+      "contentUrl": "/data/templates/language/drupal.txt",
+      "sizeBytes": 1399,
+      "blobSha": "3856fe46344e521ad88f68280e21cd6dd68b370b"
+    },
+    {
+      "id": "community/php/drupal7",
+      "name": "Drupal7 (PHP)",
+      "category": "community",
+      "path": "community/PHP/Drupal7.gitignore",
+      "contentUrl": "/data/templates/community/php/drupal7.txt",
+      "sizeBytes": 805,
+      "blobSha": "da61e4a5916323655f24a437e2d8a0ada5cd2490"
+    },
+    {
+      "id": "language/eagle",
+      "name": "Eagle",
+      "category": "language",
+      "path": "Eagle.gitignore",
+      "contentUrl": "/data/templates/language/eagle.txt",
+      "sizeBytes": 517,
+      "blobSha": "28f0b9715e61afe86dbbfc3312c22c38e6b7c6d6"
+    },
+    {
+      "id": "global/eclipse",
+      "name": "Eclipse",
+      "category": "global",
+      "path": "Global/Eclipse.gitignore",
+      "contentUrl": "/data/templates/global/eclipse.txt",
+      "sizeBytes": 948,
+      "blobSha": "85723da801aafc9dfd634b77c57dff875d1d8fcc"
+    },
+    {
+      "id": "language/ecu.test",
+      "name": "ecu.test",
+      "category": "language",
+      "path": "ecu.test.gitignore",
+      "contentUrl": "/data/templates/language/ecu.test.txt",
+      "sizeBytes": 2038,
+      "blobSha": "fd49503014a8b9925545ba9a699807e649a82608"
+    },
+    {
+      "id": "global/eiffelstudio",
+      "name": "EiffelStudio",
+      "category": "global",
+      "path": "Global/EiffelStudio.gitignore",
+      "contentUrl": "/data/templates/global/eiffelstudio.txt",
+      "sizeBytes": 36,
+      "blobSha": "f41b4f70216d896c6e9420c3392de9a44f1ed97f"
+    },
+    {
+      "id": "language/elisp",
+      "name": "Elisp",
+      "category": "language",
+      "path": "Elisp.gitignore",
+      "contentUrl": "/data/templates/language/elisp.txt",
+      "sizeBytes": 142,
+      "blobSha": "adef969d3d29ce478ab99da20283c3ed9c06e51d"
+    },
+    {
+      "id": "language/elixir",
+      "name": "Elixir",
+      "category": "language",
+      "path": "Elixir.gitignore",
+      "contentUrl": "/data/templates/language/elixir.txt",
+      "sizeBytes": 732,
+      "blobSha": "977848c83776f907df1ccb54ab84eb512e80a327"
+    },
+    {
+      "id": "language/elm",
+      "name": "Elm",
+      "category": "language",
+      "path": "Elm.gitignore",
+      "contentUrl": "/data/templates/language/elm.txt",
+      "sizeBytes": 79,
+      "blobSha": "8b631e7de00937af125d4f143a50fb67c0c8c24c"
+    },
+    {
+      "id": "global/emacs",
+      "name": "Emacs",
+      "category": "global",
+      "path": "Global/Emacs.gitignore",
+      "contentUrl": "/data/templates/global/emacs.txt",
+      "sizeBytes": 531,
+      "blobSha": "489b89280cb10671512ea7fb2a30e316de8a0305"
+    },
+    {
+      "id": "global/ensime",
+      "name": "Ensime",
+      "category": "global",
+      "path": "Global/Ensime.gitignore",
+      "contentUrl": "/data/templates/global/ensime.txt",
+      "sizeBytes": 57,
+      "blobSha": "f2daebb9f4b575b53e3fa101cf880342fb41990e"
+    },
+    {
+      "id": "language/episerver",
+      "name": "EPiServer",
+      "category": "language",
+      "path": "EPiServer.gitignore",
+      "contentUrl": "/data/templates/language/episerver.txt",
+      "sizeBytes": 81,
+      "blobSha": "97037de743e26b47451a693b0c186564c669b4dc"
+    },
+    {
+      "id": "language/erlang",
+      "name": "Erlang",
+      "category": "language",
+      "path": "Erlang.gitignore",
+      "contentUrl": "/data/templates/language/erlang.txt",
+      "sizeBytes": 154,
+      "blobSha": "751a61d1a14668f17ccb740755ab549e2aa2b337"
+    },
+    {
+      "id": "community/embedded/esp-idf",
+      "name": "esp-idf (embedded)",
+      "category": "community",
+      "path": "community/embedded/esp-idf.gitignore",
+      "contentUrl": "/data/templates/community/embedded/esp-idf.txt",
+      "sizeBytes": 150,
+      "blobSha": "3713b15792a61c42251d98869c4fc1157352b3ce"
+    },
+    {
+      "id": "global/espresso",
+      "name": "Espresso",
+      "category": "global",
+      "path": "Global/Espresso.gitignore",
+      "contentUrl": "/data/templates/global/espresso.txt",
+      "sizeBytes": 9,
+      "blobSha": "1234530b5b320e2abc6d55e8d9a8b5ab7f59e53a"
+    },
+    {
+      "id": "community/exercism",
+      "name": "Exercism",
+      "category": "community",
+      "path": "community/Exercism.gitignore",
+      "contentUrl": "/data/templates/community/exercism.txt",
+      "sizeBytes": 140,
+      "blobSha": "b74882c8e5f938631bb92a7ea8e7545aa49b5937"
+    },
+    {
+      "id": "community/javascript/expo",
+      "name": "Expo (JavaScript)",
+      "category": "community",
+      "path": "community/JavaScript/Expo.gitignore",
+      "contentUrl": "/data/templates/community/javascript/expo.txt",
+      "sizeBytes": 833,
+      "blobSha": "3e8c3561b8a631b048c36f14344f32aa8e28512b"
+    },
+    {
+      "id": "language/expressionengine",
+      "name": "ExpressionEngine",
+      "category": "language",
+      "path": "ExpressionEngine.gitignore",
+      "contentUrl": "/data/templates/language/expressionengine.txt",
+      "sizeBytes": 342,
+      "blobSha": "314e4df123ac81790a9b8035c42f8d7e2d775794"
+    },
+    {
+      "id": "language/extjs",
+      "name": "ExtJs",
+      "category": "language",
+      "path": "ExtJs.gitignore",
+      "contentUrl": "/data/templates/language/extjs.txt",
+      "sizeBytes": 225,
+      "blobSha": "ab97a8cc3e11a430d4081ef3ad490be6b416ba9b"
+    },
+    {
+      "id": "language/fancy",
+      "name": "Fancy",
+      "category": "language",
+      "path": "Fancy.gitignore",
+      "contentUrl": "/data/templates/language/fancy.txt",
+      "sizeBytes": 12,
+      "blobSha": "70d6e631e55268e6bf2f051e37e4856c852a9d1e"
+    },
+    {
+      "id": "language/finale",
+      "name": "Finale",
+      "category": "language",
+      "path": "Finale.gitignore",
+      "contentUrl": "/data/templates/language/finale.txt",
+      "sizeBytes": 184,
+      "blobSha": "7ef08e0c343f2ca3252bd3f78381a9920d70bdd8"
+    },
+    {
+      "id": "language/firebase",
+      "name": "Firebase",
+      "category": "language",
+      "path": "Firebase.gitignore",
+      "contentUrl": "/data/templates/language/firebase.txt",
+      "sizeBytes": 397,
+      "blobSha": "b8497a7bdf79348ca573395ac446c9630d4f2a98"
+    },
+    {
+      "id": "community/linux/flatpak",
+      "name": "Flatpak (Linux)",
+      "category": "community",
+      "path": "community/Linux/Flatpak.gitignore",
+      "contentUrl": "/data/templates/community/linux/flatpak.txt",
+      "sizeBytes": 31,
+      "blobSha": "9a5619c685b4e7e52338b5a89fbe1070f9db641c"
+    },
+    {
+      "id": "language/flaxengine",
+      "name": "FlaxEngine",
+      "category": "language",
+      "path": "FlaxEngine.gitignore",
+      "contentUrl": "/data/templates/language/flaxengine.txt",
+      "sizeBytes": 482,
+      "blobSha": "b47056844315e9017b9c8338b71098da797dda5a"
+    },
+    {
+      "id": "global/flexbuilder",
+      "name": "FlexBuilder",
+      "category": "global",
+      "path": "Global/FlexBuilder.gitignore",
+      "contentUrl": "/data/templates/global/flexbuilder.txt",
+      "sizeBytes": 29,
+      "blobSha": "bbbfb91d9ebd03f852c3478393fe82ec579339ae"
+    },
+    {
+      "id": "language/flutter",
+      "name": "Flutter",
+      "category": "language",
+      "path": "Flutter.gitignore",
+      "contentUrl": "/data/templates/language/flutter.txt",
+      "sizeBytes": 2527,
+      "blobSha": "9027afe934f7bfe92887a7fe76557dd488c1f4d0"
+    },
+    {
+      "id": "language/forcedotcom",
+      "name": "ForceDotCom",
+      "category": "language",
+      "path": "ForceDotCom.gitignore",
+      "contentUrl": "/data/templates/language/forcedotcom.txt",
+      "sizeBytes": 57,
+      "blobSha": "3933cd4dd502f8a47cd5ea9b36293a12348ce12c"
+    },
+    {
+      "id": "language/fortran",
+      "name": "Fortran",
+      "category": "language",
+      "path": "Fortran.gitignore",
+      "contentUrl": "/data/templates/language/fortran.txt",
+      "aliasOf": "C++.gitignore",
+      "sizeBytes": 647,
+      "blobSha": "5daba98a3e6c9988fc042b3e191dee32b0f0e4a7"
+    },
+    {
+      "id": "community/freecad",
+      "name": "FreeCAD",
+      "category": "community",
+      "path": "community/FreeCAD.gitignore",
+      "contentUrl": "/data/templates/community/freecad.txt",
+      "sizeBytes": 67,
+      "blobSha": "d9aad68111de48650d789de9d7fef6484cda78b3"
+    },
+    {
+      "id": "language/fuelphp",
+      "name": "FuelPHP",
+      "category": "language",
+      "path": "FuelPHP.gitignore",
+      "contentUrl": "/data/templates/language/fuelphp.txt",
+      "sizeBytes": 648,
+      "blobSha": "d69f71f433894b801b796323b64b46ad6116dec7"
+    },
+    {
+      "id": "language/gcov",
+      "name": "Gcov",
+      "category": "language",
+      "path": "Gcov.gitignore",
+      "contentUrl": "/data/templates/language/gcov.txt",
+      "sizeBytes": 56,
+      "blobSha": "a6451430e174707029c8fc97467899ed91a42a09"
+    },
+    {
+      "id": "language/gitbook",
+      "name": "GitBook",
+      "category": "language",
+      "path": "GitBook.gitignore",
+      "contentUrl": "/data/templates/language/gitbook.txt",
+      "sizeBytes": 353,
+      "blobSha": "4cb12d8db77a1f9f11e1f7923b6f6f5075e003cf"
+    },
+    {
+      "id": "language/githubpages",
+      "name": "GitHubPages",
+      "category": "language",
+      "path": "GitHubPages.gitignore",
+      "contentUrl": "/data/templates/language/githubpages.txt",
+      "sizeBytes": 665,
+      "blobSha": "807c07fc551f854566dda3f395ee4c1b08876e62"
+    },
+    {
+      "id": "language/gleam",
+      "name": "Gleam",
+      "category": "language",
+      "path": "Gleam.gitignore",
+      "contentUrl": "/data/templates/language/gleam.txt",
+      "sizeBytes": 34,
+      "blobSha": "599be4eb9294fa93ae3e22fc8d4e3828b74d8dd2"
+    },
+    {
+      "id": "community/gnome/gnomeshellextension",
+      "name": "GNOMEShellExtension (GNOME)",
+      "category": "community",
+      "path": "community/GNOME/GNOMEShellExtension.gitignore",
+      "contentUrl": "/data/templates/community/gnome/gnomeshellextension.txt",
+      "sizeBytes": 58,
+      "blobSha": "a608cbb9da87d69b8ff71c0773e2feb06bf83452"
+    },
+    {
+      "id": "language/go",
+      "name": "Go",
+      "category": "language",
+      "path": "Go.gitignore",
+      "contentUrl": "/data/templates/language/go.txt",
+      "sizeBytes": 588,
+      "blobSha": "8dd1ac9d22a96616e911c5157ce4deea22272baa"
+    },
+    {
+      "id": "community/golang/go.allowlist",
+      "name": "Go.AllowList (Golang)",
+      "category": "community",
+      "path": "community/Golang/Go.AllowList.gitignore",
+      "contentUrl": "/data/templates/community/golang/go.allowlist.txt",
+      "sizeBytes": 389,
+      "blobSha": "a309a018a2ae140c33de0db6d1b9cceef4e4da5b"
+    },
+    {
+      "id": "language/godot",
+      "name": "Godot",
+      "category": "language",
+      "path": "Godot.gitignore",
+      "contentUrl": "/data/templates/language/godot.txt",
+      "sizeBytes": 408,
+      "blobSha": "f0d08d7b17a9cda55aedae82300f39453014fd93"
+    },
+    {
+      "id": "global/gpg",
+      "name": "GPG",
+      "category": "global",
+      "path": "Global/GPG.gitignore",
+      "contentUrl": "/data/templates/global/gpg.txt",
+      "sizeBytes": 10,
+      "blobSha": "cf2aca6b32260288a72cb28c6cd1a459ef827882"
+    },
+    {
+      "id": "language/gradle",
+      "name": "Gradle",
+      "category": "language",
+      "path": "Gradle.gitignore",
+      "contentUrl": "/data/templates/language/gradle.txt",
+      "sizeBytes": 412,
+      "blobSha": "903ca7feab35da0eb306101d4092e5c2d1e95111"
+    },
+    {
+      "id": "language/grails",
+      "name": "Grails",
+      "category": "language",
+      "path": "Grails.gitignore",
+      "contentUrl": "/data/templates/language/grails.txt",
+      "sizeBytes": 583,
+      "blobSha": "9185f14c37cea61288692c406f086577750b8ec5"
+    },
+    {
+      "id": "community/gretl",
+      "name": "Gretl",
+      "category": "community",
+      "path": "community/Gretl.gitignore",
+      "contentUrl": "/data/templates/community/gretl.txt",
+      "sizeBytes": 222,
+      "blobSha": "582489e5422200e438842143cc9e720ea538307c"
+    },
+    {
+      "id": "language/gwt",
+      "name": "GWT",
+      "category": "language",
+      "path": "GWT.gitignore",
+      "contentUrl": "/data/templates/language/gwt.txt",
+      "sizeBytes": 343,
+      "blobSha": "a01e7fcd9219dc5935ff31052e310573e9fb62fd"
+    },
+    {
+      "id": "community/javascript/hardhat",
+      "name": "Hardhat (JavaScript)",
+      "category": "community",
+      "path": "community/JavaScript/Hardhat.gitignore",
+      "contentUrl": "/data/templates/community/javascript/hardhat.txt",
+      "sizeBytes": 425,
+      "blobSha": "5e0221f06292b545dcf1b9c65319161661cfb919"
+    },
+    {
+      "id": "language/haskell",
+      "name": "Haskell",
+      "category": "language",
+      "path": "Haskell.gitignore",
+      "contentUrl": "/data/templates/language/haskell.txt",
+      "sizeBytes": 259,
+      "blobSha": "21a1134ded9c67c6319bac7664fe2d3a8fd27b22"
+    },
+    {
+      "id": "language/haxe",
+      "name": "Haxe",
+      "category": "language",
+      "path": "Haxe.gitignore",
+      "contentUrl": "/data/templates/language/haxe.txt",
+      "sizeBytes": 36,
+      "blobSha": "efafc9e9402068174a1fd689581ecb9a76bb2107"
+    },
+    {
+      "id": "community/hexo",
+      "name": "Hexo",
+      "category": "community",
+      "path": "community/Hexo.gitignore",
+      "contentUrl": "/data/templates/community/hexo.txt",
+      "sizeBytes": 202,
+      "blobSha": "570a5e7b5db33b27b154d0a7c7ec8b24b34ba1b9"
+    },
+    {
+      "id": "language/hip",
+      "name": "HIP",
+      "category": "language",
+      "path": "HIP.gitignore",
+      "contentUrl": "/data/templates/language/hip.txt",
+      "sizeBytes": 1544,
+      "blobSha": "6eb329b13c1f00a2199e6df5f5017fb71602db0c"
+    },
+    {
+      "id": "community/hol",
+      "name": "HOL",
+      "category": "community",
+      "path": "community/HOL.gitignore",
+      "contentUrl": "/data/templates/community/hol.txt",
+      "sizeBytes": 112,
+      "blobSha": "da703dc20aa3dbccd9c56868e626eba0dd0b69c8"
+    },
+    {
+      "id": "community/golang/hugo",
+      "name": "Hugo (Golang)",
+      "category": "community",
+      "path": "community/Golang/Hugo.gitignore",
+      "contentUrl": "/data/templates/community/golang/hugo.txt",
+      "sizeBytes": 219,
+      "blobSha": "86c95ef4d2aa84542c59c321c59744a1fda7eecf"
+    },
+    {
+      "id": "language/iar",
+      "name": "IAR",
+      "category": "language",
+      "path": "IAR.gitignore",
+      "contentUrl": "/data/templates/language/iar.txt",
+      "sizeBytes": 543,
+      "blobSha": "726a12fc14a0627f08c210f58ee6a105c2fc4bfb"
+    },
+    {
+      "id": "community/embedded/iar_ewarm",
+      "name": "IAR_EWARM (embedded)",
+      "category": "community",
+      "path": "community/embedded/IAR_EWARM.gitignore",
+      "contentUrl": "/data/templates/community/embedded/iar_ewarm.txt",
+      "sizeBytes": 462,
+      "blobSha": "2f04d86da30074d951978270b0736e9d34c99b3b"
+    },
+    {
+      "id": "language/idris",
+      "name": "Idris",
+      "category": "language",
+      "path": "Idris.gitignore",
+      "contentUrl": "/data/templates/language/idris.txt",
+      "sizeBytes": 43,
+      "blobSha": "0f4e72c71c3010a753cd798ac4fdbf5bc5f2d7f0"
+    },
+    {
+      "id": "language/igorpro",
+      "name": "IGORPro",
+      "category": "language",
+      "path": "IGORPro.gitignore",
+      "contentUrl": "/data/templates/language/igorpro.txt",
+      "sizeBytes": 121,
+      "blobSha": "c62be65003661fa515e1301b03e82ecac7a59a94"
+    },
+    {
+      "id": "global/images",
+      "name": "Images",
+      "category": "global",
+      "path": "Global/Images.gitignore",
+      "contentUrl": "/data/templates/global/images.txt",
+      "sizeBytes": 501,
+      "blobSha": "97dcdbe6a95767b982f447cd2db560c7e0a4ccb8"
+    },
+    {
+      "id": "community/dotnet/inforcms",
+      "name": "InforCMS (DotNet)",
+      "category": "community",
+      "path": "community/DotNet/InforCMS.gitignore",
+      "contentUrl": "/data/templates/community/dotnet/inforcms.txt",
+      "sizeBytes": 414,
+      "blobSha": "29c7d8e52a20583d4267fd98eb8ec9a710fde2e8"
+    },
+    {
+      "id": "language/java",
+      "name": "Java",
+      "category": "language",
+      "path": "Java.gitignore",
+      "contentUrl": "/data/templates/language/java.txt",
+      "sizeBytes": 290,
+      "blobSha": "524f0963bd1d8c6149eb6f2dc52a5fc50c7637ad"
+    },
+    {
+      "id": "language/jboss",
+      "name": "JBoss",
+      "category": "language",
+      "path": "JBoss.gitignore",
+      "contentUrl": "/data/templates/language/jboss.txt",
+      "sizeBytes": 509,
+      "blobSha": "75d1731ed97a0077c65f77aa8c73ca4bdd9940e1"
+    },
+    {
+      "id": "community/java/jboss4",
+      "name": "JBoss4 (Java)",
+      "category": "community",
+      "path": "community/Java/JBoss4.gitignore",
+      "contentUrl": "/data/templates/community/java/jboss4.txt",
+      "sizeBytes": 427,
+      "blobSha": "d416538cc73ee1df640ea23e910593970ac0a76f"
+    },
+    {
+      "id": "community/java/jboss6",
+      "name": "JBoss6 (Java)",
+      "category": "community",
+      "path": "community/Java/JBoss6.gitignore",
+      "contentUrl": "/data/templates/community/java/jboss6.txt",
+      "sizeBytes": 936,
+      "blobSha": "7c0b4dc02d2f816d78d1d891df7e83a4fd628161"
+    },
+    {
+      "id": "global/jdeveloper",
+      "name": "JDeveloper",
+      "category": "global",
+      "path": "Global/JDeveloper.gitignore",
+      "contentUrl": "/data/templates/global/jdeveloper.txt",
+      "sizeBytes": 256,
+      "blobSha": "4b2d207c0c7310e6ec8ff76148350911dd535474"
+    },
+    {
+      "id": "language/jekyll",
+      "name": "Jekyll",
+      "category": "language",
+      "path": "Jekyll.gitignore",
+      "contentUrl": "/data/templates/language/jekyll.txt",
+      "sizeBytes": 107,
+      "blobSha": "74a9223a450d467a8067d8e03acc241a3dd8d963"
+    },
+    {
+      "id": "language/jenkins_home",
+      "name": "JENKINS_HOME",
+      "category": "language",
+      "path": "JENKINS_HOME.gitignore",
+      "contentUrl": "/data/templates/language/jenkins_home.txt",
+      "sizeBytes": 1816,
+      "blobSha": "2516c0994903f022b56eaa0ccd57b49cd8e3d030"
+    },
+    {
+      "id": "global/jenv",
+      "name": "JEnv",
+      "category": "global",
+      "path": "Global/JEnv.gitignore",
+      "contentUrl": "/data/templates/global/jenv.txt",
+      "sizeBytes": 110,
+      "blobSha": "d838300ad5ead5c3dd08ebf2e80878315792ca54"
+    },
+    {
+      "id": "global/jetbrains",
+      "name": "JetBrains",
+      "category": "global",
+      "path": "Global/JetBrains.gitignore",
+      "contentUrl": "/data/templates/global/jetbrains.txt",
+      "sizeBytes": 2105,
+      "blobSha": "5dd44ca4c86e7599ec491bfb25142dfafb8d6241"
+    },
+    {
+      "id": "community/php/jigsaw",
+      "name": "Jigsaw (PHP)",
+      "category": "community",
+      "path": "community/PHP/Jigsaw.gitignore",
+      "contentUrl": "/data/templates/community/php/jigsaw.txt",
+      "sizeBytes": 125,
+      "blobSha": "7cf61e81b1252d8da7b98c4864b62ae1352339bd"
+    },
+    {
+      "id": "language/joomla",
+      "name": "Joomla",
+      "category": "language",
+      "path": "Joomla.gitignore",
+      "contentUrl": "/data/templates/language/joomla.txt",
+      "sizeBytes": 31043,
+      "blobSha": "41a9ba415c52a4fd0e21b49284ffad12c780ccec"
+    },
+    {
+      "id": "language/julia",
+      "name": "Julia",
+      "category": "language",
+      "path": "Julia.gitignore",
+      "contentUrl": "/data/templates/language/julia.txt",
+      "sizeBytes": 1030,
+      "blobSha": "bd680cde03d4ceb5813d2562f660b38d29502d6d"
+    },
+    {
+      "id": "community/python/jupyternotebooks",
+      "name": "JupyterNotebooks (Python)",
+      "category": "community",
+      "path": "community/Python/JupyterNotebooks.gitignore",
+      "contentUrl": "/data/templates/community/python/jupyternotebooks.txt",
+      "sizeBytes": 373,
+      "blobSha": "f45b39dedbaeaf0e8bb6ac83871700c1a1dd4979"
+    },
+    {
+      "id": "language/katalon",
+      "name": "Katalon",
+      "category": "language",
+      "path": "Katalon.gitignore",
+      "contentUrl": "/data/templates/language/katalon.txt",
+      "sizeBytes": 465,
+      "blobSha": "c788c921d2103a8801b2624b4cafc2121cf991d1"
+    },
+    {
+      "id": "global/kate",
+      "name": "Kate",
+      "category": "global",
+      "path": "Global/Kate.gitignore",
+      "contentUrl": "/data/templates/global/kate.txt",
+      "sizeBytes": 79,
+      "blobSha": "4c27508b6b2308af37833b8ef9e4a4a8e1692dfe"
+    },
+    {
+      "id": "global/kdevelop4",
+      "name": "KDevelop4",
+      "category": "global",
+      "path": "Global/KDevelop4.gitignore",
+      "contentUrl": "/data/templates/global/kdevelop4.txt",
+      "sizeBytes": 16,
+      "blobSha": "7ac57b1add40a1974f992dd2c4cab849daaaf345"
+    },
+    {
+      "id": "community/dotnet/kentico",
+      "name": "Kentico (DotNet)",
+      "category": "community",
+      "path": "community/DotNet/Kentico.gitignore",
+      "contentUrl": "/data/templates/community/dotnet/kentico.txt",
+      "sizeBytes": 1745,
+      "blobSha": "3b278b6aed9dfcf44cc2b996ce58f01f8531fd05"
+    },
+    {
+      "id": "language/kicad",
+      "name": "KiCad",
+      "category": "language",
+      "path": "KiCad.gitignore",
+      "contentUrl": "/data/templates/language/kicad.txt",
+      "sizeBytes": 607,
+      "blobSha": "45def52351c56123e21841ece0b08da2f4c953ef"
+    },
+    {
+      "id": "language/kohana",
+      "name": "Kohana",
+      "category": "language",
+      "path": "Kohana.gitignore",
+      "contentUrl": "/data/templates/language/kohana.txt",
+      "sizeBytes": 39,
+      "blobSha": "8b2ab01a8004afafdcc3c50f0faed4a7eb0b64f6"
+    },
+    {
+      "id": "language/kotlin",
+      "name": "Kotlin",
+      "category": "language",
+      "path": "Kotlin.gitignore",
+      "contentUrl": "/data/templates/language/kotlin.txt",
+      "sizeBytes": 426,
+      "blobSha": "e563c564e7583e96120c508179c771d0be0efe56"
+    },
+    {
+      "id": "language/labview",
+      "name": "LabVIEW",
+      "category": "language",
+      "path": "LabVIEW.gitignore",
+      "contentUrl": "/data/templates/language/labview.txt",
+      "sizeBytes": 176,
+      "blobSha": "472cf4e919ea55d318deaf75802740adc7adcd51"
+    },
+    {
+      "id": "language/langchain",
+      "name": "LangChain",
+      "category": "language",
+      "path": "LangChain.gitignore",
+      "contentUrl": "/data/templates/language/langchain.txt",
+      "sizeBytes": 186,
+      "blobSha": "c76ebfd92261d31e7fb7802d11ec1cc9586e91ce"
+    },
+    {
+      "id": "language/laravel",
+      "name": "Laravel",
+      "category": "language",
+      "path": "Laravel.gitignore",
+      "contentUrl": "/data/templates/language/laravel.txt",
+      "sizeBytes": 437,
+      "blobSha": "9cbb7838d374cd45e2e5b4858fa940fb94a09c25"
+    },
+    {
+      "id": "language/lasal",
+      "name": "Lasal",
+      "category": "language",
+      "path": "Lasal.gitignore",
+      "contentUrl": "/data/templates/language/lasal.txt",
+      "sizeBytes": 852,
+      "blobSha": "e02b6601d59866aab7513597516fa0419962ef0e"
+    },
+    {
+      "id": "global/lazarus",
+      "name": "Lazarus",
+      "category": "global",
+      "path": "Global/Lazarus.gitignore",
+      "contentUrl": "/data/templates/global/lazarus.txt",
+      "sizeBytes": 407,
+      "blobSha": "b32943f1c6e718ae2f8ff201a0c3f3c10d4cfb84"
+    },
+    {
+      "id": "language/lean",
+      "name": "Lean",
+      "category": "language",
+      "path": "Lean.gitignore",
+      "contentUrl": "/data/templates/language/lean.txt",
+      "sizeBytes": 70,
+      "blobSha": "d4aa2921db37984877488e87dc26f1d2a550ff7b"
+    },
+    {
+      "id": "global/lefthook",
+      "name": "Lefthook",
+      "category": "global",
+      "path": "Global/Lefthook.gitignore",
+      "contentUrl": "/data/templates/global/lefthook.txt",
+      "sizeBytes": 418,
+      "blobSha": "35409f0e02a3c80a5224fada17f7ed8f0de55cc4"
+    },
+    {
+      "id": "language/leiningen",
+      "name": "Leiningen",
+      "category": "language",
+      "path": "Leiningen.gitignore",
+      "contentUrl": "/data/templates/language/leiningen.txt",
+      "sizeBytes": 157,
+      "blobSha": "a4cb69a32cccf287d2e818c80ba5be860a0767f4"
+    },
+    {
+      "id": "language/lemonstand",
+      "name": "LemonStand",
+      "category": "language",
+      "path": "LemonStand.gitignore",
+      "contentUrl": "/data/templates/language/lemonstand.txt",
+      "sizeBytes": 348,
+      "blobSha": "c7d94ad34b06f7e11238d19b6bd60361d4eebced"
+    },
+    {
+      "id": "community/lensstudio",
+      "name": "LensStudio",
+      "category": "community",
+      "path": "community/LensStudio.gitignore",
+      "contentUrl": "/data/templates/community/lensstudio.txt",
+      "sizeBytes": 199,
+      "blobSha": "5aa2e9500036306962c910a487f3dfed7a1af5f7"
+    },
+    {
+      "id": "community/libogc",
+      "name": "libogc",
+      "category": "community",
+      "path": "community/libogc.gitignore",
+      "contentUrl": "/data/templates/community/libogc.txt",
+      "sizeBytes": 870,
+      "blobSha": "e8800d57192e61d2b3ac58bda54283a88c41c73b"
+    },
+    {
+      "id": "global/libreoffice",
+      "name": "LibreOffice",
+      "category": "global",
+      "path": "Global/LibreOffice.gitignore",
+      "contentUrl": "/data/templates/global/libreoffice.txt",
+      "sizeBytes": 30,
+      "blobSha": "586beac91d3c9a6e85cef5706aa8c49c301587f1"
+    },
+    {
+      "id": "language/lilypond",
+      "name": "Lilypond",
+      "category": "language",
+      "path": "Lilypond.gitignore",
+      "contentUrl": "/data/templates/language/lilypond.txt",
+      "sizeBytes": 33,
+      "blobSha": "513e6edd9c4a5bda43eb376c2f9a5d318eb135ec"
+    },
+    {
+      "id": "global/linux",
+      "name": "Linux",
+      "category": "global",
+      "path": "Global/Linux.gitignore",
+      "contentUrl": "/data/templates/global/linux.txt",
+      "sizeBytes": 428,
+      "blobSha": "bf62b878c1f32bef9cb6ff4d4fe2dbaab65b30f1"
+    },
+    {
+      "id": "language/lithium",
+      "name": "Lithium",
+      "category": "language",
+      "path": "Lithium.gitignore",
+      "contentUrl": "/data/templates/language/lithium.txt",
+      "sizeBytes": 28,
+      "blobSha": "7b22568ea890623c6c43f242ecd5bb0ac5ece6cf"
+    },
+    {
+      "id": "community/logtalk",
+      "name": "Logtalk",
+      "category": "community",
+      "path": "community/Logtalk.gitignore",
+      "contentUrl": "/data/templates/community/logtalk.txt",
+      "sizeBytes": 373,
+      "blobSha": "c680e647b35120c641057404a7436a72d674bfd2"
+    },
+    {
+      "id": "language/lua",
+      "name": "Lua",
+      "category": "language",
+      "path": "Lua.gitignore",
+      "contentUrl": "/data/templates/language/lua.txt",
+      "sizeBytes": 323,
+      "blobSha": "180988936c5683a7f8fd5c59ed7b5c45d15b9ab0"
+    },
+    {
+      "id": "language/luau",
+      "name": "Luau",
+      "category": "language",
+      "path": "Luau.gitignore",
+      "contentUrl": "/data/templates/language/luau.txt",
+      "sizeBytes": 236,
+      "blobSha": "f7ecbc96aedbbbcedbcdd26364e6773d811bc19e"
+    },
+    {
+      "id": "global/lyx",
+      "name": "LyX",
+      "category": "global",
+      "path": "Global/LyX.gitignore",
+      "contentUrl": "/data/templates/global/lyx.txt",
+      "sizeBytes": 75,
+      "blobSha": "8efe0195cf363a07c69f74da3f28e762933d7a63"
+    },
+    {
+      "id": "global/macos",
+      "name": "macOS",
+      "category": "global",
+      "path": "Global/macOS.gitignore",
+      "contentUrl": "/data/templates/global/macos.txt",
+      "sizeBytes": 904,
+      "blobSha": "e5328c061b39eb6a3ab3a4310a2a0a0dfb3b2ec8"
+    },
+    {
+      "id": "language/magento",
+      "name": "Magento",
+      "category": "language",
+      "path": "Magento.gitignore",
+      "contentUrl": "/data/templates/language/magento.txt",
+      "sizeBytes": 714,
+      "blobSha": "a7c58deef189898b9c2b5d2a00851bc6af4f0891"
+    },
+    {
+      "id": "community/php/magento1",
+      "name": "Magento1 (PHP)",
+      "category": "community",
+      "path": "community/PHP/Magento1.gitignore",
+      "contentUrl": "/data/templates/community/php/magento1.txt",
+      "sizeBytes": 757,
+      "blobSha": "ba8f3b3cd637600afd5b8453f886a47a1cf36125"
+    },
+    {
+      "id": "community/php/magento2",
+      "name": "Magento2 (PHP)",
+      "category": "community",
+      "path": "community/PHP/Magento2.gitignore",
+      "contentUrl": "/data/templates/community/php/magento2.txt",
+      "sizeBytes": 1363,
+      "blobSha": "8bfac02254d47b0f6fe5e643cbc2e01e1825cb3d"
+    },
+    {
+      "id": "global/matlab",
+      "name": "MATLAB",
+      "category": "global",
+      "path": "Global/MATLAB.gitignore",
+      "contentUrl": "/data/templates/global/matlab.txt",
+      "sizeBytes": 381,
+      "blobSha": "6724bee3c8479d168e2d5df6e4ab4c8b2a868b3c"
+    },
+    {
+      "id": "language/maven",
+      "name": "Maven",
+      "category": "language",
+      "path": "Maven.gitignore",
+      "contentUrl": "/data/templates/language/maven.txt",
+      "sizeBytes": 390,
+      "blobSha": "d681b6ad06f6dbfd96337f980f0c3d8fcbeb9af8"
+    },
+    {
+      "id": "global/mercurial",
+      "name": "Mercurial",
+      "category": "global",
+      "path": "Global/Mercurial.gitignore",
+      "contentUrl": "/data/templates/global/mercurial.txt",
+      "sizeBytes": 50,
+      "blobSha": "e65d113798823a541056bda2495e83046b680cf3"
+    },
+    {
+      "id": "language/mercury",
+      "name": "Mercury",
+      "category": "language",
+      "path": "Mercury.gitignore",
+      "contentUrl": "/data/templates/language/mercury.txt",
+      "sizeBytes": 93,
+      "blobSha": "70ec86939718241f046522a8cc0143d5deeecaea"
+    },
+    {
+      "id": "global/metals",
+      "name": "Metals",
+      "category": "global",
+      "path": "Global/Metals.gitignore",
+      "contentUrl": "/data/templates/global/metals.txt",
+      "sizeBytes": 185,
+      "blobSha": "779e796bb8ede8a22e301312daa98779eab2aeb4"
+    },
+    {
+      "id": "language/metaprogrammingsystem",
+      "name": "MetaProgrammingSystem",
+      "category": "language",
+      "path": "MetaProgrammingSystem.gitignore",
+      "contentUrl": "/data/templates/language/metaprogrammingsystem.txt",
+      "sizeBytes": 391,
+      "blobSha": "3e75841041c283547b25fdc71e35f347f366518e"
+    },
+    {
+      "id": "community/metatrader5",
+      "name": "MetaTrader5",
+      "category": "community",
+      "path": "community/MetaTrader5.gitignore",
+      "contentUrl": "/data/templates/community/metatrader5.txt",
+      "sizeBytes": 2321,
+      "blobSha": "21fef0aa1a51eacc944a34e535ffc83e9ea21739"
+    },
+    {
+      "id": "community/javascript/meteor",
+      "name": "Meteor (JavaScript)",
+      "category": "community",
+      "path": "community/JavaScript/Meteor.gitignore",
+      "contentUrl": "/data/templates/community/javascript/meteor.txt",
+      "sizeBytes": 247,
+      "blobSha": "7194fd0e17dc68d3ff9b6385e751f7aaa4e0a0ca"
+    },
+    {
+      "id": "community/embedded/microchip_mplab_x_ide",
+      "name": "Microchip_MPLAB_X_IDE (embedded)",
+      "category": "community",
+      "path": "community/embedded/Microchip_MPLAB_X_IDE.gitignore",
+      "contentUrl": "/data/templates/community/embedded/microchip_mplab_x_ide.txt",
+      "sizeBytes": 932,
+      "blobSha": "a50e8966866175638a4baa84fe1f89b9db00f450"
+    },
+    {
+      "id": "global/microsoftoffice",
+      "name": "MicrosoftOffice",
+      "category": "global",
+      "path": "Global/MicrosoftOffice.gitignore",
+      "contentUrl": "/data/templates/global/microsoftoffice.txt",
+      "sizeBytes": 214,
+      "blobSha": "6501a7d322335bc87f4e4bf3e717bc1fd2653c09"
+    },
+    {
+      "id": "global/mise",
+      "name": "mise",
+      "category": "global",
+      "path": "Global/mise.gitignore",
+      "contentUrl": "/data/templates/global/mise.txt",
+      "sizeBytes": 489,
+      "blobSha": "8548d03a9412380627d8114d0ff472f89c8b4a7d"
+    },
+    {
+      "id": "language/modelica",
+      "name": "Modelica",
+      "category": "language",
+      "path": "Modelica.gitignore",
+      "contentUrl": "/data/templates/language/modelica.txt",
+      "sizeBytes": 476,
+      "blobSha": "aa2cc996da16d130032d6142b97f60ebd410286e"
+    },
+    {
+      "id": "language/modelsim",
+      "name": "ModelSim",
+      "category": "language",
+      "path": "ModelSim.gitignore",
+      "contentUrl": "/data/templates/language/modelsim.txt",
+      "sizeBytes": 282,
+      "blobSha": "46592b864309fb7f92a1d01157127e69545cfb4c"
+    },
+    {
+      "id": "global/momentics",
+      "name": "Momentics",
+      "category": "global",
+      "path": "Global/Momentics.gitignore",
+      "contentUrl": "/data/templates/global/momentics.txt",
+      "sizeBytes": 76,
+      "blobSha": "b14db2d8645e862c5d804f2ed58f51d2b6f6392e"
+    },
+    {
+      "id": "global/monodevelop",
+      "name": "MonoDevelop",
+      "category": "global",
+      "path": "Global/MonoDevelop.gitignore",
+      "contentUrl": "/data/templates/global/monodevelop.txt",
+      "sizeBytes": 93,
+      "blobSha": "ef38d06b08f1a71d7e38804ceae506370917f063"
+    },
+    {
+      "id": "language/moonbit",
+      "name": "MoonBit",
+      "category": "language",
+      "path": "MoonBit.gitignore",
+      "contentUrl": "/data/templates/language/moonbit.txt",
+      "sizeBytes": 1138,
+      "blobSha": "b4ddc16d7f4657944a506024c5aaf72c1285816a"
+    },
+    {
+      "id": "community/move",
+      "name": "Move",
+      "category": "community",
+      "path": "community/Move.gitignore",
+      "contentUrl": "/data/templates/community/move.txt",
+      "sizeBytes": 122,
+      "blobSha": "b7d406e7bb08187334f052072a81dcccc57858d2"
+    },
+    {
+      "id": "language/nanoc",
+      "name": "Nanoc",
+      "category": "language",
+      "path": "Nanoc.gitignore",
+      "contentUrl": "/data/templates/language/nanoc.txt",
+      "sizeBytes": 203,
+      "blobSha": "6f35daaf4782872165883d0dbca3bd6743892306"
+    },
+    {
+      "id": "community/nasaspecsintact",
+      "name": "NasaSpecsIntact",
+      "category": "community",
+      "path": "community/NasaSpecsIntact.gitignore",
+      "contentUrl": "/data/templates/community/nasaspecsintact.txt",
+      "sizeBytes": 1100,
+      "blobSha": "626d18167e05d03f827c3ce9a7d20c03daa4fb4f"
+    },
+    {
+      "id": "language/nestjs",
+      "name": "Nestjs",
+      "category": "language",
+      "path": "Nestjs.gitignore",
+      "contentUrl": "/data/templates/language/nestjs.txt",
+      "sizeBytes": 263,
+      "blobSha": "845341e446c9bc3be0325f4e6d82b5a080ce158b"
+    },
+    {
+      "id": "global/netbeans",
+      "name": "NetBeans",
+      "category": "global",
+      "path": "Global/NetBeans.gitignore",
+      "contentUrl": "/data/templates/global/netbeans.txt",
+      "sizeBytes": 119,
+      "blobSha": "45112875da9d7490560a4c672abd0a8f6553a5a7"
+    },
+    {
+      "id": "language/nextjs",
+      "name": "Nextjs",
+      "category": "language",
+      "path": "Nextjs.gitignore",
+      "contentUrl": "/data/templates/language/nextjs.txt",
+      "sizeBytes": 500,
+      "blobSha": "98ffd86b6c49da2ccff4a2cc4483f3c419373526"
+    },
+    {
+      "id": "community/python/nikola",
+      "name": "Nikola (Python)",
+      "category": "community",
+      "path": "community/Python/Nikola.gitignore",
+      "contentUrl": "/data/templates/community/python/nikola.txt",
+      "sizeBytes": 123,
+      "blobSha": "dac64b4125f1f814a50321f510b1d622cc62fe0c"
+    },
+    {
+      "id": "language/nim",
+      "name": "Nim",
+      "category": "language",
+      "path": "Nim.gitignore",
+      "contentUrl": "/data/templates/language/nim.txt",
+      "sizeBytes": 33,
+      "blobSha": "32e1dc0fdec7f15dec4fa2940ed5a02bb76ce2f1"
+    },
+    {
+      "id": "global/ninja",
+      "name": "Ninja",
+      "category": "global",
+      "path": "Global/Ninja.gitignore",
+      "contentUrl": "/data/templates/global/ninja.txt",
+      "sizeBytes": 23,
+      "blobSha": "50e58f24cc9b2f2df1930192503ead036e6fc764"
+    },
+    {
+      "id": "language/nix",
+      "name": "Nix",
+      "category": "language",
+      "path": "Nix.gitignore",
+      "contentUrl": "/data/templates/language/nix.txt",
+      "sizeBytes": 217,
+      "blobSha": "a357584809e0185a8008e8d23608301ffa31ed65"
+    },
+    {
+      "id": "language/node",
+      "name": "Node",
+      "category": "language",
+      "path": "Node.gitignore",
+      "contentUrl": "/data/templates/language/node.txt",
+      "sizeBytes": 2357,
+      "blobSha": "9ff2f29468b104cb0f4c8b00380413f4c7d71ea3"
+    },
+    {
+      "id": "global/notepadpp",
+      "name": "NotepadPP",
+      "category": "global",
+      "path": "Global/NotepadPP.gitignore",
+      "contentUrl": "/data/templates/global/notepadpp.txt",
+      "sizeBytes": 28,
+      "blobSha": "f8585187ad5e60dd5392cca61b1f7a7e7da0e309"
+    },
+    {
+      "id": "community/obsidian/notesandcoreconfiguration",
+      "name": "NotesAndCoreConfiguration (Obsidian)",
+      "category": "community",
+      "path": "community/Obsidian/NotesAndCoreConfiguration.gitignore",
+      "contentUrl": "/data/templates/community/obsidian/notesandcoreconfiguration.txt",
+      "sizeBytes": 805,
+      "blobSha": "4eff01dae1331118e941528115b2a90887cfa988"
+    },
+    {
+      "id": "community/obsidian/notesandextendedconfiguration",
+      "name": "NotesAndExtendedConfiguration (Obsidian)",
+      "category": "community",
+      "path": "community/Obsidian/NotesAndExtendedConfiguration.gitignore",
+      "contentUrl": "/data/templates/community/obsidian/notesandextendedconfiguration.txt",
+      "sizeBytes": 1723,
+      "blobSha": "58c3f71e4824f0a1f324b8670fb55052c14297cb"
+    },
+    {
+      "id": "community/obsidian/notesonly",
+      "name": "NotesOnly (Obsidian)",
+      "category": "community",
+      "path": "community/Obsidian/NotesOnly.gitignore",
+      "contentUrl": "/data/templates/community/obsidian/notesonly.txt",
+      "sizeBytes": 155,
+      "blobSha": "2b3b76ee0ec99c88d4947ff8ca33eec7cef38447"
+    },
+    {
+      "id": "community/javascript/nwjs",
+      "name": "NWjs (JavaScript)",
+      "category": "community",
+      "path": "community/JavaScript/NWjs.gitignore",
+      "contentUrl": "/data/templates/community/javascript/nwjs.txt",
+      "sizeBytes": 424,
+      "blobSha": "f006b08b5423b76beb786ca8f21de600f1ebcadc"
+    },
+    {
+      "id": "language/objective-c",
+      "name": "Objective-C",
+      "category": "language",
+      "path": "Objective-C.gitignore",
+      "contentUrl": "/data/templates/language/objective-c.txt",
+      "sizeBytes": 1140,
+      "blobSha": "2ebce16e6e6afe92e9d568900d2d23813ff2b635"
+    },
+    {
+      "id": "language/ocaml",
+      "name": "OCaml",
+      "category": "language",
+      "path": "OCaml.gitignore",
+      "contentUrl": "/data/templates/language/ocaml.txt",
+      "sizeBytes": 612,
+      "blobSha": "23823e1888ba0e5b971b8c57ea13e5d97fd120e3"
+    },
+    {
+      "id": "global/octave",
+      "name": "Octave",
+      "category": "global",
+      "path": "Global/Octave.gitignore",
+      "contentUrl": "/data/templates/global/octave.txt",
+      "aliasOf": "Global/MATLAB.gitignore",
+      "sizeBytes": 381,
+      "blobSha": "b1d60544df7dc402f0e3736710a25e04dbf1defd"
+    },
+    {
+      "id": "global/ohmyopenagent",
+      "name": "OhMyOpenAgent",
+      "category": "global",
+      "path": "Global/OhMyOpenAgent.gitignore",
+      "contentUrl": "/data/templates/global/ohmyopenagent.txt",
+      "sizeBytes": 30,
+      "blobSha": "1db7377114f73c6c7f6e98a994a60741b19979d5"
+    },
+    {
+      "id": "language/opa",
+      "name": "Opa",
+      "category": "language",
+      "path": "Opa.gitignore",
+      "contentUrl": "/data/templates/language/opa.txt",
+      "sizeBytes": 90,
+      "blobSha": "74c6219ceda9291aec7f74386d27ec7b75580844"
+    },
+    {
+      "id": "language/opencart",
+      "name": "OpenCart",
+      "category": "language",
+      "path": "OpenCart.gitignore",
+      "contentUrl": "/data/templates/language/opencart.txt",
+      "sizeBytes": 237,
+      "blobSha": "97be41faa387f53ec974ea83d42321af7c65e901"
+    },
+    {
+      "id": "community/openssl",
+      "name": "OpenSSL",
+      "category": "community",
+      "path": "community/OpenSSL.gitignore",
+      "contentUrl": "/data/templates/community/openssl.txt",
+      "sizeBytes": 348,
+      "blobSha": "732b1f165ab1260b66c332eef3e24302242694c1"
+    },
+    {
+      "id": "community/opentofu",
+      "name": "OpenTofu",
+      "category": "community",
+      "path": "community/OpenTofu.gitignore",
+      "contentUrl": "/data/templates/community/opentofu.txt",
+      "sizeBytes": 1059,
+      "blobSha": "8a7f7b76a1d9e911f6943f31960125ca6793daae"
+    },
+    {
+      "id": "language/oracleforms",
+      "name": "OracleForms",
+      "category": "language",
+      "path": "OracleForms.gitignore",
+      "contentUrl": "/data/templates/language/oracleforms.txt",
+      "sizeBytes": 100,
+      "blobSha": "699a494011875395b4247a15bbcb909f1b38e5a7"
+    },
+    {
+      "id": "global/otto",
+      "name": "Otto",
+      "category": "global",
+      "path": "Global/Otto.gitignore",
+      "contentUrl": "/data/templates/global/otto.txt",
+      "sizeBytes": 7,
+      "blobSha": "5aa263f9db03327b7a58a134f3a0005c280644af"
+    },
+    {
+      "id": "language/packer",
+      "name": "Packer",
+      "category": "language",
+      "path": "Packer.gitignore",
+      "contentUrl": "/data/templates/language/packer.txt",
+      "sizeBytes": 427,
+      "blobSha": "caa24ec789aee5dc2926e31b679c4ecd6ece2930"
+    },
+    {
+      "id": "global/patch",
+      "name": "Patch",
+      "category": "global",
+      "path": "Global/Patch.gitignore",
+      "contentUrl": "/data/templates/global/patch.txt",
+      "sizeBytes": 13,
+      "blobSha": "6ffab9ad295867b50b6bedab13206270be229a40"
+    },
+    {
+      "id": "language/perl",
+      "name": "Perl",
+      "category": "language",
+      "path": "Perl.gitignore",
+      "contentUrl": "/data/templates/language/perl.txt",
+      "sizeBytes": 461,
+      "blobSha": "4008b3c7755785dd01f4bd35ce5b3785b756cb30"
+    },
+    {
+      "id": "language/phalcon",
+      "name": "Phalcon",
+      "category": "language",
+      "path": "Phalcon.gitignore",
+      "contentUrl": "/data/templates/language/phalcon.txt",
+      "sizeBytes": 29,
+      "blobSha": "6ffe3aa220a9838f75900cf00e755ced29859d7a"
+    },
+    {
+      "id": "community/elixir/phoenix",
+      "name": "Phoenix (Elixir)",
+      "category": "community",
+      "path": "community/Elixir/Phoenix.gitignore",
+      "contentUrl": "/data/templates/community/elixir/phoenix.txt",
+      "sizeBytes": 457,
+      "blobSha": "522c8d56c21ab3ce12f46fd639845854dead1c30"
+    },
+    {
+      "id": "community/php/pimcore",
+      "name": "Pimcore (PHP)",
+      "category": "community",
+      "path": "community/PHP/Pimcore.gitignore",
+      "contentUrl": "/data/templates/community/php/pimcore.txt",
+      "sizeBytes": 973,
+      "blobSha": "4090b4ad78af49655acc209abd81c916dc498274"
+    },
+    {
+      "id": "global/platformio",
+      "name": "PlatformIO",
+      "category": "global",
+      "path": "Global/PlatformIO.gitignore",
+      "contentUrl": "/data/templates/global/platformio.txt",
+      "sizeBytes": 102,
+      "blobSha": "2de98aba16f166d9f7a3db741d7a6254dd8e2eb4"
+    },
+    {
+      "id": "language/playframework",
+      "name": "PlayFramework",
+      "category": "language",
+      "path": "PlayFramework.gitignore",
+      "contentUrl": "/data/templates/language/playframework.txt",
+      "sizeBytes": 164,
+      "blobSha": "ae5ec9fe1d9fb888c1ab3d2fac9fe15868505e5c"
+    },
+    {
+      "id": "language/plone",
+      "name": "Plone",
+      "category": "language",
+      "path": "Plone.gitignore",
+      "contentUrl": "/data/templates/language/plone.txt",
+      "sizeBytes": 137,
+      "blobSha": "770a8681ac36ee996cb0a45a1ff90e160f4ba267"
+    },
+    {
+      "id": "language/prestashop",
+      "name": "Prestashop",
+      "category": "language",
+      "path": "Prestashop.gitignore",
+      "contentUrl": "/data/templates/language/prestashop.txt",
+      "sizeBytes": 3464,
+      "blobSha": "ce648b00f1c763bc3e0d07e877b590d350ccbf6e"
+    },
+    {
+      "id": "language/processing",
+      "name": "Processing",
+      "category": "language",
+      "path": "Processing.gitignore",
+      "contentUrl": "/data/templates/language/processing.txt",
+      "sizeBytes": 174,
+      "blobSha": "942ebbccb5de847b95c94c8c6430bc97bdfefee0"
+    },
+    {
+      "id": "global/psoccreator",
+      "name": "PSoCCreator",
+      "category": "global",
+      "path": "Global/PSoCCreator.gitignore",
+      "contentUrl": "/data/templates/global/psoccreator.txt",
+      "sizeBytes": 200,
+      "blobSha": "15ae040bcda65e93a62301506804c16564b9dae7"
+    },
+    {
+      "id": "community/puppet",
+      "name": "Puppet",
+      "category": "community",
+      "path": "community/Puppet.gitignore",
+      "contentUrl": "/data/templates/community/puppet.txt",
+      "sizeBytes": 238,
+      "blobSha": "4fcdca7dc9541fbd809b082e64dff8737867a433"
+    },
+    {
+      "id": "language/purescript",
+      "name": "PureScript",
+      "category": "language",
+      "path": "PureScript.gitignore",
+      "contentUrl": "/data/templates/language/purescript.txt",
+      "sizeBytes": 98,
+      "blobSha": "de86604d370f097f52164369b9c198b967e10ec5"
+    },
+    {
+      "id": "global/putty",
+      "name": "PuTTY",
+      "category": "global",
+      "path": "Global/PuTTY.gitignore",
+      "contentUrl": "/data/templates/global/putty.txt",
+      "sizeBytes": 20,
+      "blobSha": "c37466b1c799981e482239280fdeaf787fe376c9"
+    },
+    {
+      "id": "language/python",
+      "name": "Python",
+      "category": "language",
+      "path": "Python.gitignore",
+      "contentUrl": "/data/templates/language/python.txt",
+      "sizeBytes": 4728,
+      "blobSha": "2a58ecc113325340e28eaeb5cca80d48740f4006"
+    },
+    {
+      "id": "language/qooxdoo",
+      "name": "Qooxdoo",
+      "category": "language",
+      "path": "Qooxdoo.gitignore",
+      "contentUrl": "/data/templates/language/qooxdoo.txt",
+      "sizeBytes": 58,
+      "blobSha": "d0c64102d85bb01cabfe12c34a5639e00c78060d"
+    },
+    {
+      "id": "language/qt",
+      "name": "Qt",
+      "category": "language",
+      "path": "Qt.gitignore",
+      "contentUrl": "/data/templates/language/qt.txt",
+      "sizeBytes": 642,
+      "blobSha": "f417ad0dfb51f5e10c0afa6d5c5953e947eec0ce"
+    },
+    {
+      "id": "language/r",
+      "name": "R",
+      "category": "language",
+      "path": "R.gitignore",
+      "contentUrl": "/data/templates/language/r.txt",
+      "sizeBytes": 720,
+      "blobSha": "a71206e977b6209cd86adc6ee110615d4af315b7"
+    },
+    {
+      "id": "language/racket",
+      "name": "Racket",
+      "category": "language",
+      "path": "Racket.gitignore",
+      "contentUrl": "/data/templates/language/racket.txt",
+      "sizeBytes": 44,
+      "blobSha": "93e407298df57df71d77593450b8faac3bb5b442"
+    },
+    {
+      "id": "community/racket",
+      "name": "Racket",
+      "category": "community",
+      "path": "community/Racket.gitignore",
+      "contentUrl": "/data/templates/community/racket.txt",
+      "sizeBytes": 226,
+      "blobSha": "962478a15ec24d6f39dda6e741f795a606c6a4bc"
+    },
+    {
+      "id": "language/rails",
+      "name": "Rails",
+      "category": "language",
+      "path": "Rails.gitignore",
+      "contentUrl": "/data/templates/language/rails.txt",
+      "sizeBytes": 1358,
+      "blobSha": "d7af9738edddc925b77751d2e024245613968fae"
+    },
+    {
+      "id": "language/raku",
+      "name": "Raku",
+      "category": "language",
+      "path": "Raku.gitignore",
+      "contentUrl": "/data/templates/language/raku.txt",
+      "sizeBytes": 132,
+      "blobSha": "4e6cc237692f8372196f53e090d7d2ea53c72073"
+    },
+    {
+      "id": "community/red",
+      "name": "Red",
+      "category": "community",
+      "path": "community/Red.gitignore",
+      "contentUrl": "/data/templates/community/red.txt",
+      "sizeBytes": 304,
+      "blobSha": "b78a06fc376a96e3d5c4312761dbf255d78870d0"
+    },
+    {
+      "id": "global/redcar",
+      "name": "Redcar",
+      "category": "global",
+      "path": "Global/Redcar.gitignore",
+      "contentUrl": "/data/templates/global/redcar.txt",
+      "sizeBytes": 8,
+      "blobSha": "b4a9d1d68e3b1dcaace9308b0562b55e992ebc26"
+    },
+    {
+      "id": "global/redis",
+      "name": "Redis",
+      "category": "global",
+      "path": "Global/Redis.gitignore",
+      "contentUrl": "/data/templates/global/redis.txt",
+      "sizeBytes": 51,
+      "blobSha": "57c1c230f920f9872a433c20b56af2adc99de996"
+    },
+    {
+      "id": "community/python/renpy",
+      "name": "RenPy (Python)",
+      "category": "community",
+      "path": "community/Python/RenPy.gitignore",
+      "contentUrl": "/data/templates/community/python/renpy.txt",
+      "sizeBytes": 139,
+      "blobSha": "243b45ba4d8cf2b40bc911fb00c40867e2e01f3a"
+    },
+    {
+      "id": "language/rescript",
+      "name": "ReScript",
+      "category": "language",
+      "path": "ReScript.gitignore",
+      "contentUrl": "/data/templates/language/rescript.txt",
+      "sizeBytes": 31,
+      "blobSha": "b7364c932a4ba79d42afde65e6c97469bdec8017"
+    },
+    {
+      "id": "language/rhodesrhomobile",
+      "name": "RhodesRhomobile",
+      "category": "language",
+      "path": "RhodesRhomobile.gitignore",
+      "contentUrl": "/data/templates/language/rhodesrhomobile.txt",
+      "sizeBytes": 77,
+      "blobSha": "a211dcc3b0f7f791892ebc2a21048982403a5efc"
+    },
+    {
+      "id": "language/ros",
+      "name": "ROS",
+      "category": "language",
+      "path": "ROS.gitignore",
+      "contentUrl": "/data/templates/language/ros.txt",
+      "sizeBytes": 538,
+      "blobSha": "35d74bb771f5ef74aa1259a9e472c379e4d58d86"
+    },
+    {
+      "id": "community/ros2",
+      "name": "ROS2",
+      "category": "community",
+      "path": "community/ROS2.gitignore",
+      "contentUrl": "/data/templates/community/ros2.txt",
+      "sizeBytes": 245,
+      "blobSha": "6cc824d8e6d94a21b4729d87378b38e8a6a52998"
+    },
+    {
+      "id": "language/ruby",
+      "name": "Ruby",
+      "category": "language",
+      "path": "Ruby.gitignore",
+      "contentUrl": "/data/templates/language/ruby.txt",
+      "sizeBytes": 1205,
+      "blobSha": "e3200e0f8145a0287931e92b16edbc679b62ff21"
+    },
+    {
+      "id": "language/rust",
+      "name": "Rust",
+      "category": "language",
+      "path": "Rust.gitignore",
+      "contentUrl": "/data/templates/language/rust.txt",
+      "sizeBytes": 779,
+      "blobSha": "c3ec7d27c17bc94e2d99b1ead09d3f7863006f97"
+    },
+    {
+      "id": "language/rux",
+      "name": "Rux",
+      "category": "language",
+      "path": "Rux.gitignore",
+      "contentUrl": "/data/templates/language/rux.txt",
+      "sizeBytes": 31,
+      "blobSha": "8bc477d6624c8bbf0503ce6a47cfdf6983fb851f"
+    },
+    {
+      "id": "language/salesforce",
+      "name": "Salesforce",
+      "category": "language",
+      "path": "Salesforce.gitignore",
+      "contentUrl": "/data/templates/language/salesforce.txt",
+      "sizeBytes": 732,
+      "blobSha": "01a414ca797db2b6c205b13c2c55ad43abdd2e4f"
+    },
+    {
+      "id": "community/aws/sam",
+      "name": "SAM (AWS)",
+      "category": "community",
+      "path": "community/AWS/SAM.gitignore",
+      "contentUrl": "/data/templates/community/aws/sam.txt",
+      "sizeBytes": 167,
+      "blobSha": "dc9d020aee1ebc1a23c02d80a1c33c0cb35ebaeb"
+    },
+    {
+      "id": "language/sass",
+      "name": "Sass",
+      "category": "language",
+      "path": "Sass.gitignore",
+      "contentUrl": "/data/templates/language/sass.txt",
+      "sizeBytes": 45,
+      "blobSha": "159f515170b8ff415671ce5f26746b62aacf1558"
+    },
+    {
+      "id": "global/sbt",
+      "name": "SBT",
+      "category": "global",
+      "path": "Global/SBT.gitignore",
+      "contentUrl": "/data/templates/global/sbt.txt",
+      "sizeBytes": 230,
+      "blobSha": "98ee5070d7adb008d1205f0918a6074c5b452edf"
+    },
+    {
+      "id": "language/scala",
+      "name": "Scala",
+      "category": "language",
+      "path": "Scala.gitignore",
+      "contentUrl": "/data/templates/language/scala.txt",
+      "sizeBytes": 124,
+      "blobSha": "22eb384e70ce4f7170b03a67b6782d4a46fbe405"
+    },
+    {
+      "id": "language/scheme",
+      "name": "Scheme",
+      "category": "language",
+      "path": "Scheme.gitignore",
+      "contentUrl": "/data/templates/language/scheme.txt",
+      "sizeBytes": 44,
+      "blobSha": "cbb89d78da51cb0087893b4069218550a6cd2886"
+    },
+    {
+      "id": "language/scons",
+      "name": "SCons",
+      "category": "language",
+      "path": "SCons.gitignore",
+      "contentUrl": "/data/templates/language/scons.txt",
+      "sizeBytes": 152,
+      "blobSha": "8c2ad7038b2b7ef645c7a7ed4b10b1bb38b57c0a"
+    },
+    {
+      "id": "language/scrivener",
+      "name": "Scrivener",
+      "category": "language",
+      "path": "Scrivener.gitignore",
+      "contentUrl": "/data/templates/language/scrivener.txt",
+      "sizeBytes": 174,
+      "blobSha": "5884b0c6c3d5b7c2e9371968d8aed7b2a7d890e5"
+    },
+    {
+      "id": "language/sdcc",
+      "name": "Sdcc",
+      "category": "language",
+      "path": "Sdcc.gitignore",
+      "contentUrl": "/data/templates/language/sdcc.txt",
+      "sizeBytes": 55,
+      "blobSha": "07ee7d59abafb0f5ab798356e8c2302574f7455a"
+    },
+    {
+      "id": "language/seamgen",
+      "name": "SeamGen",
+      "category": "language",
+      "path": "SeamGen.gitignore",
+      "contentUrl": "/data/templates/language/seamgen.txt",
+      "sizeBytes": 961,
+      "blobSha": "a418cf376c573a7923af942bccea53c3d512dfab"
+    },
+    {
+      "id": "language/sketchup",
+      "name": "SketchUp",
+      "category": "language",
+      "path": "SketchUp.gitignore",
+      "contentUrl": "/data/templates/language/sketchup.txt",
+      "sizeBytes": 6,
+      "blobSha": "5160df3c6bf8b351360ec6b4ff45003c84021cfe"
+    },
+    {
+      "id": "global/slickedit",
+      "name": "SlickEdit",
+      "category": "global",
+      "path": "Global/SlickEdit.gitignore",
+      "contentUrl": "/data/templates/global/slickedit.txt",
+      "sizeBytes": 323,
+      "blobSha": "f30b8da457c6da2d2fc9641dd9f962e57b7fb13c"
+    },
+    {
+      "id": "language/smalltalk",
+      "name": "Smalltalk",
+      "category": "language",
+      "path": "Smalltalk.gitignore",
+      "contentUrl": "/data/templates/language/smalltalk.txt",
+      "sizeBytes": 388,
+      "blobSha": "178d87af45bcb405789bda095443f839827a5de5"
+    },
+    {
+      "id": "community/linux/snap",
+      "name": "Snap (Linux)",
+      "category": "community",
+      "path": "community/Linux/Snap.gitignore",
+      "contentUrl": "/data/templates/community/linux/snap.txt",
+      "sizeBytes": 363,
+      "blobSha": "ea38c6dd427cf29cf2635da44d3b4b314c4397ad"
+    },
+    {
+      "id": "language/solidity-remix",
+      "name": "Solidity-Remix",
+      "category": "language",
+      "path": "Solidity-Remix.gitignore",
+      "contentUrl": "/data/templates/language/solidity-remix.txt",
+      "sizeBytes": 168,
+      "blobSha": "6fb67dad1d01d07a2564d4ee736ec8c9a13d3589"
+    },
+    {
+      "id": "language/solidworks",
+      "name": "SolidWorks",
+      "category": "language",
+      "path": "SolidWorks.gitignore",
+      "contentUrl": "/data/templates/language/solidworks.txt",
+      "sizeBytes": 318,
+      "blobSha": "8e35f97396cd90a511806453ab63497166f75cfc"
+    },
+    {
+      "id": "community/spfx",
+      "name": "SPFx",
+      "category": "community",
+      "path": "community/SPFx.gitignore",
+      "contentUrl": "/data/templates/community/spfx.txt",
+      "sizeBytes": 355,
+      "blobSha": "5a66b3419a4d7a9e8795178f61f10d9574d9ebe0"
+    },
+    {
+      "id": "community/splunk",
+      "name": "Splunk",
+      "category": "community",
+      "path": "community/Splunk.gitignore",
+      "contentUrl": "/data/templates/community/splunk.txt",
+      "sizeBytes": 192,
+      "blobSha": "d063da0ea7503b5e64498ae60d52899b2c3a376c"
+    },
+    {
+      "id": "community/java/spring",
+      "name": "Spring (Java)",
+      "category": "community",
+      "path": "community/Java/Spring.gitignore",
+      "contentUrl": "/data/templates/community/java/spring.txt",
+      "sizeBytes": 676,
+      "blobSha": "d6fdee43a78eb1c192d43b87cc1d3eb431047710"
+    },
+    {
+      "id": "language/ssdt-sqlproj",
+      "name": "SSDT-sqlproj",
+      "category": "language",
+      "path": "SSDT-sqlproj.gitignore",
+      "contentUrl": "/data/templates/language/ssdt-sqlproj.txt",
+      "sizeBytes": 471,
+      "blobSha": "c0c0a3509fe83cef8639b40f52b973f4e19e3d92"
+    },
+    {
+      "id": "global/stata",
+      "name": "Stata",
+      "category": "global",
+      "path": "Global/Stata.gitignore",
+      "contentUrl": "/data/templates/global/stata.txt",
+      "sizeBytes": 540,
+      "blobSha": "288abf8a15a89887f1999133a981070e501ddf4d"
+    },
+    {
+      "id": "language/stella",
+      "name": "Stella",
+      "category": "language",
+      "path": "Stella.gitignore",
+      "contentUrl": "/data/templates/language/stella.txt",
+      "sizeBytes": 207,
+      "blobSha": "402a5438373542b72f749cc17b6901fa9372012e"
+    },
+    {
+      "id": "global/stm32cubeide",
+      "name": "STM32CubeIDE",
+      "category": "global",
+      "path": "Global/STM32CubeIDE.gitignore",
+      "contentUrl": "/data/templates/global/stm32cubeide.txt",
+      "sizeBytes": 1295,
+      "blobSha": "dfc870ed6af622c5b4b60fcd07b803644a2383a7"
+    },
+    {
+      "id": "community/strapi",
+      "name": "Strapi",
+      "category": "community",
+      "path": "community/Strapi.gitignore",
+      "contentUrl": "/data/templates/community/strapi.txt",
+      "sizeBytes": 1489,
+      "blobSha": "178f8044370b65fcc13064ce1ece782f2ac21f44"
+    },
+    {
+      "id": "global/sublimetext",
+      "name": "SublimeText",
+      "category": "global",
+      "path": "Global/SublimeText.gitignore",
+      "contentUrl": "/data/templates/global/sublimetext.txt",
+      "sizeBytes": 820,
+      "blobSha": "fdf0abb442a51627409e9ef78270af4a3f81fb0e"
+    },
+    {
+      "id": "language/sugarcrm",
+      "name": "SugarCRM",
+      "category": "language",
+      "path": "SugarCRM.gitignore",
+      "contentUrl": "/data/templates/language/sugarcrm.txt",
+      "sizeBytes": 775,
+      "blobSha": "6a183d1c748522dd2a6c4411de27d8fee9c5cac8"
+    },
+    {
+      "id": "global/svn",
+      "name": "SVN",
+      "category": "global",
+      "path": "Global/SVN.gitignore",
+      "contentUrl": "/data/templates/global/svn.txt",
+      "sizeBytes": 6,
+      "blobSha": "1b53ace613fe442baa4dcbad46184351572d61f9"
+    },
+    {
+      "id": "language/swift",
+      "name": "Swift",
+      "category": "language",
+      "path": "Swift.gitignore",
+      "contentUrl": "/data/templates/language/swift.txt",
+      "sizeBytes": 1593,
+      "blobSha": "52fe2f7102c32aa7f837eaa73be2065be9d82802"
+    },
+    {
+      "id": "language/symfony",
+      "name": "Symfony",
+      "category": "language",
+      "path": "Symfony.gitignore",
+      "contentUrl": "/data/templates/language/symfony.txt",
+      "sizeBytes": 799,
+      "blobSha": "3dab634c1880d59f5d3c82cfcc74948c5570f9c3"
+    },
+    {
+      "id": "language/symphonycms",
+      "name": "SymphonyCMS",
+      "category": "language",
+      "path": "SymphonyCMS.gitignore",
+      "contentUrl": "/data/templates/language/symphonycms.txt",
+      "sizeBytes": 90,
+      "blobSha": "671c7ff9e32680d0a0ecf05dfc2c126f7023ca7f"
+    },
+    {
+      "id": "global/syncthing",
+      "name": "Syncthing",
+      "category": "global",
+      "path": "Global/Syncthing.gitignore",
+      "contentUrl": "/data/templates/global/syncthing.txt",
+      "sizeBytes": 149,
+      "blobSha": "6645fe9258583dcf7955ccb60ee27ecda7b98dee"
+    },
+    {
+      "id": "global/synopsysvcs",
+      "name": "SynopsysVCS",
+      "category": "global",
+      "path": "Global/SynopsysVCS.gitignore",
+      "contentUrl": "/data/templates/global/synopsysvcs.txt",
+      "sizeBytes": 967,
+      "blobSha": "ad751f6bd7563d51985158b1bec24c79b7c404ca"
+    },
+    {
+      "id": "global/tags",
+      "name": "Tags",
+      "category": "global",
+      "path": "Global/Tags.gitignore",
+      "contentUrl": "/data/templates/global/tags.txt",
+      "sizeBytes": 194,
+      "blobSha": "1fde25752466d4681ec2b1b9b1da6a636adeb1c9"
+    },
+    {
+      "id": "community/tauri",
+      "name": "Tauri",
+      "category": "community",
+      "path": "community/Tauri.gitignore",
+      "contentUrl": "/data/templates/community/tauri.txt",
+      "sizeBytes": 268,
+      "blobSha": "1b1bc54f40513054c209b56517b632953b35b7ad"
+    },
+    {
+      "id": "language/terraform",
+      "name": "Terraform",
+      "category": "language",
+      "path": "Terraform.gitignore",
+      "contentUrl": "/data/templates/language/terraform.txt",
+      "sizeBytes": 1201,
+      "blobSha": "66ee6555cbb3707ca24992f5d7b8271d5b5ae3d2"
+    },
+    {
+      "id": "community/terragrunt",
+      "name": "Terragrunt",
+      "category": "community",
+      "path": "community/Terragrunt.gitignore",
+      "contentUrl": "/data/templates/community/terragrunt.txt",
+      "sizeBytes": 123,
+      "blobSha": "ea4808637fd186cfcbff54b4e6f32576cf962866"
+    },
+    {
+      "id": "language/testcomplete",
+      "name": "TestComplete",
+      "category": "language",
+      "path": "TestComplete.gitignore",
+      "contentUrl": "/data/templates/language/testcomplete.txt",
+      "sizeBytes": 209,
+      "blobSha": "8378b9eedb158711b723414b3676a4c289ec5b57"
+    },
+    {
+      "id": "language/tex",
+      "name": "TeX",
+      "category": "language",
+      "path": "TeX.gitignore",
+      "contentUrl": "/data/templates/language/tex.txt",
+      "sizeBytes": 3422,
+      "blobSha": "8416a77b7a73bc5670ac44d73f8a864a5120a720"
+    },
+    {
+      "id": "global/textmate",
+      "name": "TextMate",
+      "category": "global",
+      "path": "Global/TextMate.gitignore",
+      "contentUrl": "/data/templates/global/textmate.txt",
+      "sizeBytes": 28,
+      "blobSha": "41e8d07a940af8caeb427cabea4c28e3c4b17480"
+    },
+    {
+      "id": "language/textpattern",
+      "name": "Textpattern",
+      "category": "language",
+      "path": "Textpattern.gitignore",
+      "contentUrl": "/data/templates/language/textpattern.txt",
+      "sizeBytes": 177,
+      "blobSha": "3805636d622db10fc13f283bcb0613336d7b6eca"
+    },
+    {
+      "id": "community/php/thinkphp",
+      "name": "ThinkPHP (PHP)",
+      "category": "community",
+      "path": "community/PHP/ThinkPHP.gitignore",
+      "contentUrl": "/data/templates/community/php/thinkphp.txt",
+      "sizeBytes": 183,
+      "blobSha": "c2276ed5c07833ec66f5f5dfc7412388dab5077b"
+    },
+    {
+      "id": "community/toit",
+      "name": "Toit",
+      "category": "community",
+      "path": "community/Toit.gitignore",
+      "contentUrl": "/data/templates/community/toit.txt",
+      "sizeBytes": 20,
+      "blobSha": "1352ef7ef2a31fb65671fdf267882f766d053978"
+    },
+    {
+      "id": "global/tortoisegit",
+      "name": "TortoiseGit",
+      "category": "global",
+      "path": "Global/TortoiseGit.gitignore",
+      "contentUrl": "/data/templates/global/tortoisegit.txt",
+      "sizeBytes": 38,
+      "blobSha": "db89590a6297e3e9675131467085967b436719ed"
+    },
+    {
+      "id": "language/touchdesigner",
+      "name": "TouchDesigner",
+      "category": "language",
+      "path": "TouchDesigner.gitignore",
+      "contentUrl": "/data/templates/language/touchdesigner.txt",
+      "sizeBytes": 236,
+      "blobSha": "6d1a7dbaecf300a7ea113be5265535ce355fbc4a"
+    },
+    {
+      "id": "language/turbogears2",
+      "name": "TurboGears2",
+      "category": "language",
+      "path": "TurboGears2.gitignore",
+      "contentUrl": "/data/templates/language/turbogears2.txt",
+      "sizeBytes": 202,
+      "blobSha": "122b3de221fee44327ae71f8610e96361db3bdc7"
+    },
+    {
+      "id": "language/twincat3",
+      "name": "TwinCAT3",
+      "category": "language",
+      "path": "TwinCAT3.gitignore",
+      "contentUrl": "/data/templates/language/twincat3.txt",
+      "sizeBytes": 1031,
+      "blobSha": "a0c929a426bf7abe67e389262145bee496f84827"
+    },
+    {
+      "id": "language/typo3",
+      "name": "Typo3",
+      "category": "language",
+      "path": "Typo3.gitignore",
+      "contentUrl": "/data/templates/language/typo3.txt",
+      "sizeBytes": 514,
+      "blobSha": "200c2a2bf79dee7d80ffdefaefaf4308d177a5d1"
+    },
+    {
+      "id": "community/uipath",
+      "name": "UiPath",
+      "category": "community",
+      "path": "community/UiPath.gitignore",
+      "contentUrl": "/data/templates/community/uipath.txt",
+      "sizeBytes": 261,
+      "blobSha": "0948dcc846c1e60f51e1a4ad2d8a111a7bae589c"
+    },
+    {
+      "id": "community/dotnet/umbraco",
+      "name": "Umbraco (DotNet)",
+      "category": "community",
+      "path": "community/DotNet/Umbraco.gitignore",
+      "contentUrl": "/data/templates/community/dotnet/umbraco.txt",
+      "sizeBytes": 1732,
+      "blobSha": "e7b03f1e2d7008329bcd67d66378677859c5053e"
+    },
+    {
+      "id": "language/unity",
+      "name": "Unity",
+      "category": "language",
+      "path": "Unity.gitignore",
+      "contentUrl": "/data/templates/language/unity.txt",
+      "sizeBytes": 3514,
+      "blobSha": "e0c6a6bfb205c5834b23f20ba5b95c00e092106e"
+    },
+    {
+      "id": "language/unrealengine",
+      "name": "UnrealEngine",
+      "category": "language",
+      "path": "UnrealEngine.gitignore",
+      "contentUrl": "/data/templates/language/unrealengine.txt",
+      "sizeBytes": 965,
+      "blobSha": "2d01a4436813718b547f5ed409c349390dd8dc0b"
+    },
+    {
+      "id": "community/utau",
+      "name": "UTAU",
+      "category": "community",
+      "path": "community/UTAU.gitignore",
+      "contentUrl": "/data/templates/community/utau.txt",
+      "sizeBytes": 414,
+      "blobSha": "bf6fd4d0a5d88a60424e3896ce332f80c3592e64"
+    },
+    {
+      "id": "community/embedded/uvision",
+      "name": "uVision (embedded)",
+      "category": "community",
+      "path": "community/embedded/uVision.gitignore",
+      "contentUrl": "/data/templates/community/embedded/uvision.txt",
+      "sizeBytes": 412,
+      "blobSha": "f69c404f814c7a3b7a7b563c840c6955cdfd7686"
+    },
+    {
+      "id": "community/v",
+      "name": "V",
+      "category": "community",
+      "path": "community/V.gitignore",
+      "contentUrl": "/data/templates/community/v.txt",
+      "sizeBytes": 65,
+      "blobSha": "dbbb0462fbae3d01fdd92e2c348578d737b1f251"
+    },
+    {
+      "id": "global/vagrant",
+      "name": "Vagrant",
+      "category": "global",
+      "path": "Global/Vagrant.gitignore",
+      "contentUrl": "/data/templates/global/vagrant.txt",
+      "sizeBytes": 98,
+      "blobSha": "a8e23454479ec5394a9d962ebcdcde6c38af8639"
+    },
+    {
+      "id": "language/vba",
+      "name": "VBA",
+      "category": "language",
+      "path": "VBA.gitignore",
+      "contentUrl": "/data/templates/language/vba.txt",
+      "sizeBytes": 884,
+      "blobSha": "ebb292a4f3dc46242a0e9dd187e5ede4d519a817"
+    },
+    {
+      "id": "global/vim",
+      "name": "Vim",
+      "category": "global",
+      "path": "Global/Vim.gitignore",
+      "contentUrl": "/data/templates/global/vim.txt",
+      "sizeBytes": 274,
+      "blobSha": "cb8a0499602491eb3018aa77aa42232479af32fe"
+    },
+    {
+      "id": "global/virtualenv",
+      "name": "VirtualEnv",
+      "category": "global",
+      "path": "Global/VirtualEnv.gitignore",
+      "contentUrl": "/data/templates/global/virtualenv.txt",
+      "sizeBytes": 329,
+      "blobSha": "018afbf5f6cd05a48b7305280f4938bb4bb7bf37"
+    },
+    {
+      "id": "global/virtuoso",
+      "name": "Virtuoso",
+      "category": "global",
+      "path": "Global/Virtuoso.gitignore",
+      "contentUrl": "/data/templates/global/virtuoso.txt",
+      "sizeBytes": 323,
+      "blobSha": "076ee8cba3044af418c686bb21fffffb73f08517"
+    },
+    {
+      "id": "language/visualstudio",
+      "name": "VisualStudio",
+      "category": "language",
+      "path": "VisualStudio.gitignore",
+      "contentUrl": "/data/templates/language/visualstudio.txt",
+      "sizeBytes": 7370,
+      "blobSha": "bbcb2d27f96d51fb2cd9057cdafb8b46416c5c58"
+    },
+    {
+      "id": "global/visualstudiocode",
+      "name": "VisualStudioCode",
+      "category": "global",
+      "path": "Global/VisualStudioCode.gitignore",
+      "contentUrl": "/data/templates/global/visualstudiocode.txt",
+      "sizeBytes": 209,
+      "blobSha": "12ee62bbb7c5fb3449386f0580fe3ca09a64d173"
+    },
+    {
+      "id": "community/javascript/vue",
+      "name": "Vue (JavaScript)",
+      "category": "community",
+      "path": "community/JavaScript/Vue.gitignore",
+      "contentUrl": "/data/templates/community/javascript/vue.txt",
+      "sizeBytes": 181,
+      "blobSha": "4538951c4b9a3602cc5069511f2d89cda5beed59"
+    },
+    {
+      "id": "language/vvvv",
+      "name": "VVVV",
+      "category": "language",
+      "path": "VVVV.gitignore",
+      "contentUrl": "/data/templates/language/vvvv.txt",
+      "sizeBytes": 56,
+      "blobSha": "7d215f2f14224e94931110663f5ea2f9e538d347"
+    },
+    {
+      "id": "language/waf",
+      "name": "Waf",
+      "category": "language",
+      "path": "Waf.gitignore",
+      "contentUrl": "/data/templates/language/waf.txt",
+      "sizeBytes": 204,
+      "blobSha": "dad2b56bddadf7af9e4721e769f7f46f6a754043"
+    },
+    {
+      "id": "global/webmethods",
+      "name": "WebMethods",
+      "category": "global",
+      "path": "Global/WebMethods.gitignore",
+      "contentUrl": "/data/templates/global/webmethods.txt",
+      "sizeBytes": 424,
+      "blobSha": "b383c25ca3c7421b63e282e466957e25697a6f92"
+    },
+    {
+      "id": "global/windows",
+      "name": "Windows",
+      "category": "global",
+      "path": "Global/Windows.gitignore",
+      "contentUrl": "/data/templates/global/windows.txt",
+      "sizeBytes": 290,
+      "blobSha": "84bffec74db3273565f4c9b3e9ffcc216cec1611"
+    },
+    {
+      "id": "language/wordpress",
+      "name": "WordPress",
+      "category": "language",
+      "path": "WordPress.gitignore",
+      "contentUrl": "/data/templates/language/wordpress.txt",
+      "sizeBytes": 850,
+      "blobSha": "8b933fa2a0092327fbddf91ace7e12461b46c6e2"
+    },
+    {
+      "id": "global/xcode",
+      "name": "Xcode",
+      "category": "global",
+      "path": "Global/Xcode.gitignore",
+      "contentUrl": "/data/templates/global/xcode.txt",
+      "sizeBytes": 29,
+      "blobSha": "5073505e08ed408be0ae06627df97d5f25a04044"
+    },
+    {
+      "id": "community/xilinx",
+      "name": "Xilinx",
+      "category": "community",
+      "path": "community/Xilinx.gitignore",
+      "contentUrl": "/data/templates/community/xilinx.txt",
+      "sizeBytes": 1388,
+      "blobSha": "afe5e8214f8a4bbf733a02854aea5bb878eb4dfa"
+    },
+    {
+      "id": "global/xilinxise",
+      "name": "XilinxISE",
+      "category": "global",
+      "path": "Global/XilinxISE.gitignore",
+      "contentUrl": "/data/templates/global/xilinxise.txt",
+      "sizeBytes": 723,
+      "blobSha": "4475f843da99d685d87c68a7c4ea5d4e00fa6563"
+    },
+    {
+      "id": "language/xojo",
+      "name": "Xojo",
+      "category": "language",
+      "path": "Xojo.gitignore",
+      "contentUrl": "/data/templates/language/xojo.txt",
+      "sizeBytes": 164,
+      "blobSha": "2feb1f707ff919a3707f5b8b19d1fc27e615d8d4"
+    },
+    {
+      "id": "language/yeoman",
+      "name": "Yeoman",
+      "category": "language",
+      "path": "Yeoman.gitignore",
+      "contentUrl": "/data/templates/language/yeoman.txt",
+      "sizeBytes": 52,
+      "blobSha": "7170d72018d19c0c6ce0fdb43c5f757cbe326c63"
+    },
+    {
+      "id": "language/yii",
+      "name": "Yii",
+      "category": "language",
+      "path": "Yii.gitignore",
+      "contentUrl": "/data/templates/language/yii.txt",
+      "sizeBytes": 120,
+      "blobSha": "70f087546f2c77ed7f0c921f4a1011ac765a0481"
+    },
+    {
+      "id": "global/zed",
+      "name": "Zed",
+      "category": "global",
+      "path": "Global/Zed.gitignore",
+      "contentUrl": "/data/templates/global/zed.txt",
+      "sizeBytes": 272,
+      "blobSha": "bf14e0ef964eff914bcbbb1a07be061e23c6931a"
+    },
+    {
+      "id": "language/zendframework",
+      "name": "ZendFramework",
+      "category": "language",
+      "path": "ZendFramework.gitignore",
+      "contentUrl": "/data/templates/language/zendframework.txt",
+      "sizeBytes": 290,
+      "blobSha": "f0b7d8585b703f2726eb98334d5452777400ef3e"
+    },
+    {
+      "id": "language/zephir",
+      "name": "Zephir",
+      "category": "language",
+      "path": "Zephir.gitignore",
+      "contentUrl": "/data/templates/language/zephir.txt",
+      "sizeBytes": 387,
+      "blobSha": "839cb5d707038d3942c268c69d6b2b86639ca33a"
+    },
+    {
+      "id": "language/zig",
+      "name": "Zig",
+      "category": "language",
+      "path": "Zig.gitignore",
+      "contentUrl": "/data/templates/language/zig.txt",
+      "sizeBytes": 34,
+      "blobSha": "ebb942209c0ba278ed170ed4916722d8ea7fb008"
+    }
+  ]
+}
